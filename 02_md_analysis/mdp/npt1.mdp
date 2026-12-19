@@ -1,0 +1,57 @@
+; ============================================================
+; npt1.mdp -- NPT equilibration, stage 1/4 (250 ps), 1 bar, 300 K
+; Restraint force constant: 1000 kJ/mol/nm^2 (full strength, same as NVT)
+; Continues from nvt.mdp checkpoint.
+; 15-PGDH / dihydrotanshinone I (DHT-I) MD project
+; Validated against GROMACS 2026.0 (conda-forge build)
+; ============================================================
+
+define          = -DPOSRES -DPOSRES_FC=1000
+
+; --- Run control ---
+integrator      = md
+dt              = 0.002
+nsteps          = 125000    ; 125000 * 2 fs = 250 ps
+
+; --- Continuation from NVT ---
+continuation    = yes       ; constraints assumed already satisfied
+gen_vel         = no        ; velocities taken from NVT checkpoint
+
+; --- Bond constraints ---
+constraints             = h-bonds
+constraint-algorithm    = LINCS
+lincs_order             = 4
+lincs_iter              = 1
+
+; --- Neighbour searching ---
+cutoff-scheme   = Verlet
+nstlist         = 20
+pbc             = xyz
+rlist           = 1.0
+
+; --- Electrostatics / van der Waals ---
+coulombtype     = PME
+rcoulomb        = 1.0
+vdwtype         = cut-off
+rvdw            = 1.0
+DispCorr        = EnerPres
+
+; --- Temperature coupling ---
+tcoupl          = V-rescale
+tc-grps         = Protein_Cofactor_Ligand Water_and_ions
+tau_t           = 0.1     0.1
+ref_t           = 300     300
+
+; --- Pressure coupling: C-rescale for equilibration (not for production) ---
+pcoupl          = C-rescale  ; GROMACS 2026 itself warns against Berendsen for any run used to draw conclusions
+pcoupltype      = isotropic
+refcoord-scaling = com     ; required with restraints + pressure coupling, else restraint ref does not scale with box
+tau_p           = 2.0
+ref_p           = 1.0
+compressibility = 4.5e-5
+
+; --- Output control ---
+nstxout         = 5000
+nstvout         = 5000
+nstenergy       = 500
+nstlog          = 500

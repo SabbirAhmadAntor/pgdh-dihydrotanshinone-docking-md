@@ -1,0 +1,6 @@
+CID: 11425923
+MolecularFormula: C18H14O3
+MolecularWeight: 278.3
+SMILES: C[C@H]1COC2=C1C(=O)C(=O)C3=C2C=CC4=C(C=CC=C43)C
+ConnectivitySMILES: CC1COC2=C1C(=O)C(=O)C3=C2C=CC4=C(C=CC=C43)C
+IUPACName: (1R)-1,6-dimethyl-1,2-dihydronaphtho[1,2-g][1]benzofuran-10,11-dione

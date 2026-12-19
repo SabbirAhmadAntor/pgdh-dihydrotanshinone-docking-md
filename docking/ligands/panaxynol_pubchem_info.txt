@@ -1,0 +1,6 @@
+CID: 5281149
+MolecularFormula: C17H24O
+MolecularWeight: 244.37
+SMILES: CCCCCCC/C=C\CC#CC#C[C@@H](C=C)O
+ConnectivitySMILES: CCCCCCCC=CCC#CC#CC(C=C)O
+IUPACName: (3R,9Z)-heptadeca-1,9-dien-4,6-diyn-3-ol

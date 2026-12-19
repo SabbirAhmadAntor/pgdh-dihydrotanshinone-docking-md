@@ -1,0 +1,5 @@
+[9PFM_DHTI] 1. Ligand heavy-atom RMSD, fit on protein Backbone, calc on DTI heavy atoms
+[9PFM_DHTI] 2. Backbone-fitted trajectory for COM displacement measurement
+[9PFM_DHTI] 3. Ligand COM on backbone-fitted trajectory
+[9PFM_DHTI] 4. Ligand-protein minimum heavy-atom distance
+[9PFM_DHTI] Phase 3 done

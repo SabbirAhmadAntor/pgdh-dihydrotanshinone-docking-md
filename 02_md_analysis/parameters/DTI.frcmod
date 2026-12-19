@@ -1,0 +1,141 @@
+Remark line goes here
+MASS
+c3 12.010        0.878
+ca 12.010        0.360
+cc 12.010        0.360
+cd 12.010        0.360
+c  12.010        0.616
+o  16.000        0.434
+c5 12.010        0.360
+os 16.000        0.465
+hc 1.008         0.135
+ha 1.008         0.135
+h1 1.008         0.135
+
+BOND
+c3-ca  243.91   1.515
+c3-hc  345.25   1.096
+ca-ca  354.25   1.399
+ca-ha  360.69   1.086
+c -ca  262.84   1.491
+ca-cc  296.50   1.453
+cc-cd  386.24   1.373
+cc-os  351.19   1.362
+c -cd  278.12   1.473
+c5-cd  249.33   1.508
+c -o   590.60   1.219
+c -c   219.37   1.549
+c3-c5  227.64   1.537
+c5-c5  220.10   1.548
+c5-hc  346.43   1.095
+c5-os  275.61   1.435
+c5-h1  343.78   1.097
+
+ANGLE
+c3-ca-ca   60.740     120.830
+ca-c3-hc   43.610     110.630
+ca-ca-ca   63.670     120.020
+ca-ca-ha   44.900     119.880
+c -ca-ca   61.440     120.330
+ca-ca-cc   62.190     120.910
+c -c -ca   58.870     118.710
+ca-c -o    77.960     122.600
+ca-cc-cd   64.000     116.030
+ca-cc-os   78.590     115.900
+c -cd-cc   62.100     121.320
+c5-cd-cc   63.340     113.360
+c5-os-cc   88.350     117.990
+cd-cc-os   82.620     111.530
+cd-c -o    78.310     123.710
+c -c -cd   59.650     116.870
+c3-c5-cd   60.350     112.720
+c5-c5-cd   61.330     108.320
+cd-c5-hc   43.560     111.830
+c -cd-c5   58.800     123.890
+c -c -o    76.230     120.790
+c5-c3-hc   43.060     110.530
+c5-c5-os   77.430     106.140
+c5-c5-h1   42.650     111.170
+c3-c5-c5   59.330     113.600
+c3-c5-hc   43.600     107.790
+c5-c5-hc   42.650     111.170
+h1-c5-os   56.440     108.460
+hc-c3-hc   35.800     107.730
+h1-c5-h1   35.700     108.130
+
+DIHE
+c3-ca-ca-ca   4   14.500       180.000           2.000
+c3-ca-ca-ha   4   14.500       180.000           2.000
+ca-ca-ca-ca   4   14.500       180.000           2.000
+ca-ca-ca-ha   4   14.500       180.000           2.000
+c -ca-ca-ca   4   14.500       180.000           2.000
+ca-ca-ca-cc   4   14.500       180.000           2.000
+c -c -ca-ca   4    4.000       180.000           2.000
+o -c -ca-ca   1    0.580       180.000           2.000
+ca-ca-cc-cd   1    0.585       180.000           2.000      same as ca-ca-ce-c2, penalty score=223.0
+ca-ca-cc-os   4    2.800       180.000           2.000      same as X -c2-ca-X , penalty score=232.0
+ca-cc-cd-c    4   16.000       180.000           2.000
+ca-cc-cd-c5   4   16.000       180.000           2.000
+ca-cc-os-c5   1    1.660       180.000           2.000      same as ca-ca-os-c3, penalty score=292.0
+cc-ca-ca-ha   4   14.500       180.000           2.000
+o -c -cd-cc   4   11.500       180.000           2.000
+c -c -cd-cc   4   11.500       180.000           2.000
+c3-c5-cd-cc   1    0.157       180.000           3.000      same as c3-c3-cd-cc, penalty score=  0.0
+c5-c5-cd-cc   1    0.157       180.000           3.000      same as c3-c3-cd-cc, penalty score=  0.0
+hc-c5-cd-cc   6    0.000         0.000           3.000      same as X -c3-cd-X , penalty score=  0.0
+cd-cc-os-c5   1    2.700       180.000          -2.000      same as c2-c2-os-c3
+cd-cc-os-c5   1    1.050       180.000          -1.000      same as c2-c2-os-c3
+cd-cc-os-c5   1    0.900       180.000           3.000      same as c2-c2-os-c3, penalty score=319.0
+ca-c -c -cd   4    1.200       180.000           2.000
+cd-c -c -o    4    1.200       180.000           2.000
+hc-c3-c5-cd   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+cd-c5-c5-os   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+cd-c5-c5-h1   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c5-cd-c    6    0.000         0.000           3.000      same as X -c3-cd-X , penalty score=  0.0
+c5-c5-cd-c    6    0.000         0.000           3.000      same as X -c3-cd-X , penalty score=  0.0
+hc-c5-cd-c    6    0.000         0.000           3.000      same as X -c3-cd-X , penalty score=  0.0
+ca-c -c -o    4    1.200       180.000           2.000
+o -c -c -o    4    1.200       180.000           2.000
+c -ca-ca-cc   4   14.500       180.000           2.000
+o -c -cd-c5   4   11.500       180.000           2.000
+c -c -cd-c5   4   11.500       180.000           2.000
+c5-c5-os-cc   3    1.150         0.000           3.000      same as X -c3-os-X , penalty score=  0.0
+c3-c5-c5-os   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+c3-c5-c5-h1   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+hc-c3-c5-c5   1    0.130         0.000           3.000      same as c3-c3-c3-hc, penalty score=  0.0
+os-cc-cd-c    4   16.000       180.000           2.000
+os-cc-cd-c5   4   16.000       180.000           2.000
+hc-c3-ca-ca   1    0.000         0.000           1.000
+ha-ca-ca-ha   4   14.500       180.000           2.000
+hc-c3-c5-hc   1    0.120         0.000           3.000      same as hc-c3-c3-hc, penalty score=  0.0
+hc-c5-c5-os   1    0.000         0.000          -3.000      same as hc-c3-c3-os
+hc-c5-c5-os   1    0.250         0.000           1.000      same as hc-c3-c3-os, penalty score=  0.0
+h1-c5-c5-hc   9    1.400         0.000           3.000      same as X -c3-c3-X , penalty score=  0.0
+h1-c5-os-cc   3    1.150         0.000           3.000      same as X -c3-os-X , penalty score=  0.0
+
+IMPROPER
+c3-ca-ca-ca         1.1          180.0         2.0
+ca-ca-ca-ha         1.1          180.0         2.0          Using general improper torsional angle  X- X-ca-ha, penalty score=  6.0)
+ca-ca-ca-ca         1.1          180.0         2.0          Using the default value
+c -ca-ca-ca         1.1          180.0         2.0          Using the default value
+ca-ca-ca-cc         1.1          180.0         2.0          Using the default value
+ca-cd-cc-os         1.1          180.0         2.0          Using the default value
+c -c5-cd-cc         1.1          180.0         2.0          Using the default value
+c -cd-c -o         10.5          180.0         2.0          Using general improper torsional angle  X- X- c- o, penalty score=  6.0)
+c -ca-c -o         10.5          180.0         2.0          Using general improper torsional angle  X- X- c- o, penalty score=  6.0)
+
+NONBON
+  c3          1.9069  0.1078
+  ca          1.8606  0.0988
+  cc          1.8606  0.0988
+  cd          1.8606  0.0988
+  c           1.8606  0.0988
+  o           1.7107  0.1463
+  c5          1.9069  0.1078
+  os          1.7713  0.0726
+  hc          1.4593  0.0208
+  ha          1.4735  0.0161
+  h1          1.3593  0.0208
+
+
+

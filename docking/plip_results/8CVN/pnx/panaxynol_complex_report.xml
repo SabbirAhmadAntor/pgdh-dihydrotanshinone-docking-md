@@ -1,0 +1,1007 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<report>
+  <plipversion>3.0.0</plipversion>
+  <bindingsite id="1" has_interactions="True">
+    <identifiers>
+      <longname>NAI</longname>
+      <ligtype>SMALLMOLECULE</ligtype>
+      <hetid>NAI</hetid>
+      <chain>A</chain>
+      <position>301</position>
+      <composite>False</composite>
+      <members>
+        <member id="1">NAI:A:301</member>
+      </members>
+      <smiles>[O][C]1[C]([C]O[PH](=[OH])(O[PH](=[OH])(O[C][C]2O[C]([C]([C]2[O])[O])N2C=N=[CH]3[CH]2=N=[CH]=N=[CH]3[N])[O])[O])O[C]([C]1[O])N1[CH][CH][C][CH](=C1)[CH](=[OH])[N]</smiles>
+      <inchikey></inchikey>
+    </identifiers>
+    <lig_properties>
+      <num_heavy_atoms>44</num_heavy_atoms>
+      <num_hbd>13</num_hbd>
+      <num_unpaired_hbd>2</num_unpaired_hbd>
+      <num_hba>17</num_hba>
+      <num_unpaired_hba>7</num_unpaired_hba>
+      <num_hal>0</num_hal>
+      <num_unpaired_hal>0</num_unpaired_hal>
+      <num_aromatic_rings>2</num_aromatic_rings>
+      <num_rotatable_bonds>11</num_rotatable_bonds>
+      <molweight>654.3536420000003</molweight>
+      <logp>0.0</logp>
+    </lig_properties>
+    <interacting_chains>
+      <interacting_chain id="1">A</interacting_chain>
+    </interacting_chains>
+    <bs_residues>
+      <bs_residue id="1" contact="False" min_dist="2.9" aa="LEU">191A</bs_residue>
+      <bs_residue id="2" contact="False" min_dist="6.1" aa="ASN">90A</bs_residue>
+      <bs_residue id="3" contact="True" min_dist="2.6" aa="ASP">36A</bs_residue>
+      <bs_residue id="4" contact="False" min_dist="3.1" aa="VAL">94A</bs_residue>
+      <bs_residue id="5" contact="False" min_dist="5.6" aa="CYS">182A</bs_residue>
+      <bs_residue id="6" contact="False" min_dist="7.4" aa="GLN">105A</bs_residue>
+      <bs_residue id="7" contact="False" min_dist="5.4" aa="ALA">41A</bs_residue>
+      <bs_residue id="8" contact="True" min_dist="2.6" aa="TRP">37A</bs_residue>
+      <bs_residue id="9" contact="False" min_dist="4.2" aa="ALA">66A</bs_residue>
+      <bs_residue id="10" contact="False" min_dist="5.6" aa="ASN">95A</bs_residue>
+      <bs_residue id="11" contact="True" min_dist="2.2" aa="VAL">186A</bs_residue>
+      <bs_residue id="12" contact="False" min_dist="6.4" aa="ILE">181A</bs_residue>
+      <bs_residue id="13" contact="False" min_dist="6.5" aa="PHE">21A</bs_residue>
+      <bs_residue id="14" contact="False" min_dist="3.1" aa="ALA">14A</bs_residue>
+      <bs_residue id="15" contact="True" min_dist="2.5" aa="LYS">155A</bs_residue>
+      <bs_residue id="16" contact="False" min_dist="6.7" aa="LEU">71A</bs_residue>
+      <bs_residue id="17" contact="True" min_dist="3.0" aa="PRO">183A</bs_residue>
+      <bs_residue id="18" contact="True" min_dist="3.6" aa="CYS">63A</bs_residue>
+      <bs_residue id="19" contact="True" min_dist="2.8" aa="VAL">65A</bs_residue>
+      <bs_residue id="20" contact="True" min_dist="2.8" aa="ALA">92A</bs_residue>
+      <bs_residue id="21" contact="False" min_dist="4.8" aa="VAL">35A</bs_residue>
+      <bs_residue id="22" contact="False" min_dist="5.9" aa="ALA">140A</bs_residue>
+      <bs_residue id="23" contact="False" min_dist="6.5" aa="ARG">19A</bs_residue>
+      <bs_residue id="24" contact="False" min_dist="7.4" aa="SER">154A</bs_residue>
+      <bs_residue id="25" contact="False" min_dist="6.2" aa="ILE">158A</bs_residue>
+      <bs_residue id="26" contact="True" min_dist="2.0" aa="TYR">151A</bs_residue>
+      <bs_residue id="27" contact="False" min_dist="6.2" aa="ILE">225A</bs_residue>
+      <bs_residue id="28" contact="False" min_dist="7.5" aa="ALA">20A</bs_residue>
+      <bs_residue id="29" contact="False" min_dist="5.0" aa="ALA">13A</bs_residue>
+      <bs_residue id="30" contact="False" min_dist="7.4" aa="THR">103A</bs_residue>
+      <bs_residue id="31" contact="False" min_dist="3.2" aa="GLY">12A</bs_residue>
+      <bs_residue id="32" contact="False" min_dist="4.5" aa="ASN">107A</bs_residue>
+      <bs_residue id="33" contact="False" min_dist="6.1" aa="PRO">222A</bs_residue>
+      <bs_residue id="34" contact="False" min_dist="7.0" aa="VAL">111A</bs_residue>
+      <bs_residue id="35" contact="False" min_dist="3.0" aa="PHE">185A</bs_residue>
+      <bs_residue id="36" contact="False" min_dist="3.4" aa="SER">137A</bs_residue>
+      <bs_residue id="37" contact="False" min_dist="3.5" aa="ASN">38A</bs_residue>
+      <bs_residue id="38" contact="False" min_dist="2.7" aa="ILE">190A</bs_residue>
+      <bs_residue id="39" contact="False" min_dist="2.8" aa="ILE">17A</bs_residue>
+      <bs_residue id="40" contact="True" min_dist="2.9" aa="ASP">64A</bs_residue>
+      <bs_residue id="41" contact="False" min_dist="7.0" aa="GLN">62A</bs_residue>
+      <bs_residue id="42" contact="False" min_dist="5.1" aa="LEU">139A</bs_residue>
+      <bs_residue id="43" contact="False" min_dist="4.3" aa="ASN">187A</bs_residue>
+      <bs_residue id="44" contact="True" min_dist="2.7" aa="THR">188A</bs_residue>
+      <bs_residue id="45" contact="True" min_dist="2.2" aa="GLN">15A</bs_residue>
+      <bs_residue id="46" contact="False" min_dist="6.1" aa="SER">110A</bs_residue>
+      <bs_residue id="47" contact="False" min_dist="4.8" aa="LYS">102A</bs_residue>
+      <bs_residue id="48" contact="False" min_dist="2.8" aa="SER">138A</bs_residue>
+      <bs_residue id="49" contact="False" min_dist="2.9" aa="ASN">91A</bs_residue>
+      <bs_residue id="50" contact="True" min_dist="3.4" aa="GLY">184A</bs_residue>
+      <bs_residue id="51" contact="False" min_dist="3.3" aa="ALA">189A</bs_residue>
+      <bs_residue id="52" contact="False" min_dist="6.9" aa="LEU">220A</bs_residue>
+      <bs_residue id="53" contact="False" min_dist="4.2" aa="GLY">18A</bs_residue>
+      <bs_residue id="54" contact="False" min_dist="3.2" aa="MET">136A</bs_residue>
+      <bs_residue id="55" contact="False" min_dist="3.1" aa="GLY">16A</bs_residue>
+      <bs_residue id="56" contact="False" min_dist="7.5" aa="GLU">192A</bs_residue>
+      <bs_residue id="57" contact="False" min_dist="6.9" aa="SER">193A</bs_residue>
+      <bs_residue id="58" contact="False" min_dist="7.5" aa="GLY">42A</bs_residue>
+      <bs_residue id="59" contact="False" min_dist="5.2" aa="THR">11A</bs_residue>
+      <bs_residue id="60" contact="False" min_dist="2.9" aa="ILE">106A</bs_residue>
+      <bs_residue id="61" contact="False" min_dist="5.9" aa="ILE">219A</bs_residue>
+      <bs_residue id="62" contact="True" min_dist="2.5" aa="GLY">93A</bs_residue>
+    </bs_residues>
+    <interactions>
+      <hydrophobic_interactions>
+        <hydrophobic_interaction id="1">
+          <resnr>183</resnr>
+          <restype>PRO</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <dist>3.86</dist>
+          <ligcarbonidx>3973</ligcarbonidx>
+          <protcarbonidx>2763</protcarbonidx>
+          <ligcoo>
+            <x>118.823</x>
+            <y>137.937</y>
+            <z>127.825</z>
+          </ligcoo>
+          <protcoo>
+            <x>117.324</x>
+            <y>134.977</y>
+            <z>125.857</z>
+          </protcoo>
+        </hydrophobic_interaction>
+      </hydrophobic_interactions>
+      <hydrogen_bonds>
+        <hydrogen_bond id="1">
+          <resnr>15</resnr>
+          <restype>GLN</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>2.23</dist_h-a>
+          <dist_d-a>3.24</dist_d-a>
+          <don_angle>167.66</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>210</donoridx>
+          <donortype>Nam</donortype>
+          <acceptoridx>3933</acceptoridx>
+          <acceptortype>O2</acceptortype>
+          <ligcoo>
+            <x>112.535</x>
+            <y>139.964</y>
+            <z>135.486</z>
+          </ligcoo>
+          <protcoo>
+            <x>110.788</x>
+            <y>140.657</y>
+            <z>138.125</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="2">
+          <resnr>36</resnr>
+          <restype>ASP</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>2.87</dist_h-a>
+          <dist_d-a>3.78</dist_d-a>
+          <don_angle>153.56</don_angle>
+          <protisdon>False</protisdon>
+          <donoridx>3939</donoridx>
+          <donortype>O3</donortype>
+          <acceptoridx>525</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>112.294</x>
+            <y>136.542</y>
+            <z>139.552</z>
+          </ligcoo>
+          <protcoo>
+            <x>112.393</x>
+            <y>135.150</y>
+            <z>143.069</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="3">
+          <resnr>37</resnr>
+          <restype>TRP</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>2.64</dist_h-a>
+          <dist_d-a>3.26</dist_d-a>
+          <don_angle>118.38</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>538</donoridx>
+          <donortype>Npl</donortype>
+          <acceptoridx>3941</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>113.648</x>
+            <y>137.038</y>
+            <z>141.704</z>
+          </ligcoo>
+          <protcoo>
+            <x>115.876</x>
+            <y>137.415</y>
+            <z>144.056</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="4">
+          <resnr>37</resnr>
+          <restype>TRP</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>2.87</dist_h-a>
+          <dist_d-a>3.54</dist_d-a>
+          <don_angle>123.49</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>530</donoridx>
+          <donortype>N3</donortype>
+          <acceptoridx>3951</acceptoridx>
+          <acceptortype>N2</acceptortype>
+          <ligcoo>
+            <x>116.126</x>
+            <y>133.730</y>
+            <z>142.332</z>
+          </ligcoo>
+          <protcoo>
+            <x>113.918</x>
+            <y>133.553</y>
+            <z>145.088</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="5">
+          <resnr>63</resnr>
+          <restype>CYS</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>2.85</dist_h-a>
+          <dist_d-a>3.75</dist_d-a>
+          <don_angle>162.33</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>942</donoridx>
+          <donortype>O2</donortype>
+          <acceptoridx>3949</acceptoridx>
+          <acceptortype>N2</acceptortype>
+          <ligcoo>
+            <x>118.055</x>
+            <y>133.202</y>
+            <z>143.662</z>
+          </ligcoo>
+          <protcoo>
+            <x>116.351</x>
+            <y>130.925</y>
+            <z>146.108</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="6">
+          <resnr>64</resnr>
+          <restype>ASP</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>3.66</dist_h-a>
+          <dist_d-a>3.99</dist_d-a>
+          <don_angle>103.77</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>962</donoridx>
+          <donortype>O2</donortype>
+          <acceptoridx>3949</acceptoridx>
+          <acceptortype>N2</acceptortype>
+          <ligcoo>
+            <x>118.055</x>
+            <y>133.202</y>
+            <z>143.662</z>
+          </ligcoo>
+          <protcoo>
+            <x>121.064</x>
+            <y>133.098</y>
+            <z>146.277</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="7">
+          <resnr>64</resnr>
+          <restype>ASP</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>2.18</dist_h-a>
+          <dist_d-a>3.15</dist_d-a>
+          <don_angle>157.69</don_angle>
+          <protisdon>False</protisdon>
+          <donoridx>3948</donoridx>
+          <donortype>Npl</donortype>
+          <acceptoridx>962</acceptoridx>
+          <acceptortype>O2</acceptortype>
+          <ligcoo>
+            <x>119.995</x>
+            <y>134.443</y>
+            <z>143.631</z>
+          </ligcoo>
+          <protcoo>
+            <x>121.064</x>
+            <y>133.098</y>
+            <z>146.277</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="8">
+          <resnr>65</resnr>
+          <restype>VAL</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>2.93</dist_h-a>
+          <dist_d-a>3.47</dist_d-a>
+          <don_angle>114.42</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>968</donoridx>
+          <donortype>N3</donortype>
+          <acceptoridx>3949</acceptoridx>
+          <acceptortype>N2</acceptortype>
+          <ligcoo>
+            <x>118.055</x>
+            <y>133.202</y>
+            <z>143.662</z>
+          </ligcoo>
+          <protcoo>
+            <x>119.939</x>
+            <y>130.630</y>
+            <z>145.043</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="9">
+          <resnr>92</resnr>
+          <restype>ALA</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>2.70</dist_h-a>
+          <dist_d-a>3.62</dist_d-a>
+          <don_angle>155.08</don_angle>
+          <protisdon>False</protisdon>
+          <donoridx>3962</donoridx>
+          <donortype>O3</donortype>
+          <acceptoridx>1414</acceptoridx>
+          <acceptortype>O2</acceptortype>
+          <ligcoo>
+            <x>119.533</x>
+            <y>135.209</y>
+            <z>133.564</z>
+          </ligcoo>
+          <protcoo>
+            <x>120.184</x>
+            <y>133.433</y>
+            <z>136.653</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="10">
+          <resnr>93</resnr>
+          <restype>GLY</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>3.25</dist_h-a>
+          <dist_d-a>4.09</dist_d-a>
+          <don_angle>150.15</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>1424</donoridx>
+          <donortype>O2</donortype>
+          <acceptoridx>3937</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>115.427</x>
+            <y>135.815</y>
+            <z>138.894</z>
+          </ligcoo>
+          <protcoo>
+            <x>118.692</x>
+            <y>137.938</y>
+            <z>137.659</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="11">
+          <resnr>93</resnr>
+          <restype>GLY</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>3.63</dist_h-a>
+          <dist_d-a>4.02</dist_d-a>
+          <don_angle>105.21</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>1427</donoridx>
+          <donortype>Nam</donortype>
+          <acceptoridx>3937</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>115.427</x>
+            <y>135.815</y>
+            <z>138.894</z>
+          </ligcoo>
+          <protcoo>
+            <x>119.031</x>
+            <y>135.290</y>
+            <z>137.190</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="12">
+          <resnr>151</resnr>
+          <restype>TYR</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>1.98</dist_h-a>
+          <dist_d-a>2.87</dist_d-a>
+          <don_angle>148.43</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>2306</donoridx>
+          <donortype>O2</donortype>
+          <acceptoridx>3964</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>120.218</x>
+            <y>137.670</y>
+            <z>132.626</z>
+          </ligcoo>
+          <protcoo>
+            <x>121.760</x>
+            <y>139.449</y>
+            <z>130.988</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="13">
+          <resnr>155</resnr>
+          <restype>LYS</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>2.49</dist_h-a>
+          <dist_d-a>3.29</dist_d-a>
+          <don_angle>133.98</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>2362</donoridx>
+          <donortype>N3+</donortype>
+          <acceptoridx>3964</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>120.218</x>
+            <y>137.670</y>
+            <z>132.626</z>
+          </ligcoo>
+          <protcoo>
+            <x>122.758</x>
+            <y>135.636</y>
+            <z>132.119</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="14">
+          <resnr>184</resnr>
+          <restype>GLY</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>3.55</dist_h-a>
+          <dist_d-a>3.98</dist_d-a>
+          <don_angle>111.01</don_angle>
+          <protisdon>False</protisdon>
+          <donoridx>3970</donoridx>
+          <donortype>O2</donortype>
+          <acceptoridx>2770</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>116.606</x>
+            <y>141.539</y>
+            <z>128.437</z>
+          </ligcoo>
+          <protcoo>
+            <x>116.825</x>
+            <y>139.728</y>
+            <z>124.898</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="15">
+          <resnr>186</resnr>
+          <restype>VAL</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>2.61</dist_h-a>
+          <dist_d-a>3.47</dist_d-a>
+          <don_angle>140.42</don_angle>
+          <protisdon>False</protisdon>
+          <donoridx>3971</donoridx>
+          <donortype>Nam</donortype>
+          <acceptoridx>2797</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>115.389</x>
+            <y>140.481</y>
+            <z>129.948</z>
+          </ligcoo>
+          <protcoo>
+            <x>113.239</x>
+            <y>142.692</y>
+            <z>128.356</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="16">
+          <resnr>186</resnr>
+          <restype>VAL</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>3.08</dist_h-a>
+          <dist_d-a>3.56</dist_d-a>
+          <don_angle>111.97</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>2797</donoridx>
+          <donortype>O3</donortype>
+          <acceptoridx>3970</acceptoridx>
+          <acceptortype>O2</acceptortype>
+          <ligcoo>
+            <x>116.606</x>
+            <y>141.539</y>
+            <z>128.437</z>
+          </ligcoo>
+          <protcoo>
+            <x>113.239</x>
+            <y>142.692</y>
+            <z>128.356</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="17">
+          <resnr>186</resnr>
+          <restype>VAL</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>False</sidechain>
+          <dist_h-a>2.17</dist_h-a>
+          <dist_d-a>3.13</dist_d-a>
+          <don_angle>154.29</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>2800</donoridx>
+          <donortype>Nam</donortype>
+          <acceptoridx>3970</acceptoridx>
+          <acceptortype>O2</acceptortype>
+          <ligcoo>
+            <x>116.606</x>
+            <y>141.539</y>
+            <z>128.437</z>
+          </ligcoo>
+          <protcoo>
+            <x>114.518</x>
+            <y>141.686</y>
+            <z>126.114</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="18">
+          <resnr>188</resnr>
+          <restype>THR</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>3.43</dist_h-a>
+          <dist_d-a>4.01</dist_d-a>
+          <don_angle>120.10</don_angle>
+          <protisdon>True</protisdon>
+          <donoridx>2838</donoridx>
+          <donortype>O3</donortype>
+          <acceptoridx>3933</acceptoridx>
+          <acceptortype>O2</acceptortype>
+          <ligcoo>
+            <x>112.535</x>
+            <y>139.964</y>
+            <z>135.486</z>
+          </ligcoo>
+          <protcoo>
+            <x>113.446</x>
+            <y>141.865</y>
+            <z>132.070</z>
+          </protcoo>
+        </hydrogen_bond>
+        <hydrogen_bond id="19">
+          <resnr>188</resnr>
+          <restype>THR</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <sidechain>True</sidechain>
+          <dist_h-a>2.66</dist_h-a>
+          <dist_d-a>3.25</dist_d-a>
+          <don_angle>118.77</don_angle>
+          <protisdon>False</protisdon>
+          <donoridx>3955</donoridx>
+          <donortype>O3</donortype>
+          <acceptoridx>2838</acceptoridx>
+          <acceptortype>O3</acceptortype>
+          <ligcoo>
+            <x>114.854</x>
+            <y>138.935</y>
+            <z>132.104</z>
+          </ligcoo>
+          <protcoo>
+            <x>113.446</x>
+            <y>141.865</y>
+            <z>132.070</z>
+          </protcoo>
+        </hydrogen_bond>
+      </hydrogen_bonds>
+      <water_bridges/>
+      <salt_bridges/>
+      <pi_stacks>
+        <pi_stack id="1">
+          <resnr>37</resnr>
+          <restype>TRP</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <prot_idx_list>
+            <idx id="1">535</idx>
+            <idx id="2">536</idx>
+            <idx id="3">538</idx>
+            <idx id="4">540</idx>
+            <idx id="5">541</idx>
+          </prot_idx_list>
+          <centdist>3.64</centdist>
+          <angle>5.28</angle>
+          <offset>0.54</offset>
+          <type>P</type>
+          <lig_idx_list>
+            <idx id="1">3946</idx>
+            <idx id="2">3947</idx>
+            <idx id="3">3949</idx>
+            <idx id="4">3950</idx>
+            <idx id="5">3951</idx>
+            <idx id="6">3952</idx>
+          </lig_idx_list>
+          <ligcoo>
+            <x>117.457</x>
+            <y>134.008</y>
+            <z>142.752</z>
+          </ligcoo>
+          <protcoo>
+            <x>116.296</x>
+            <y>136.715</y>
+            <z>144.892</z>
+          </protcoo>
+        </pi_stack>
+        <pi_stack id="2">
+          <resnr>37</resnr>
+          <restype>TRP</restype>
+          <reschain>A</reschain>
+          <resnr_lig>301</resnr_lig>
+          <restype_lig>NAI</restype_lig>
+          <reschain_lig>A</reschain_lig>
+          <prot_idx_list>
+            <idx id="1">535</idx>
+            <idx id="2">536</idx>
+            <idx id="3">538</idx>
+            <idx id="4">540</idx>
+            <idx id="5">541</idx>
+          </prot_idx_list>
+          <centdist>3.75</centdist>
+          <angle>5.43</angle>
+          <offset>1.24</offset>
+          <type>P</type>
+          <lig_idx_list>
+            <idx id="1">3943</idx>
+            <idx id="2">3944</idx>
+            <idx id="3">3945</idx>
+            <idx id="4">3946</idx>
+            <idx id="5">3952</idx>
+          </lig_idx_list>
+          <ligcoo>
+            <x>117.512</x>
+            <y>135.667</y>
+            <z>141.500</z>
+          </ligcoo>
+          <protcoo>
+            <x>116.296</x>
+            <y>136.715</y>
+            <z>144.892</z>
+          </protcoo>
+        </pi_stack>
+      </pi_stacks>
+      <pi_cation_interactions/>
+      <halogen_bonds/>
+      <metal_complexes/>
+    </interactions>
+    <mappings>
+      <smiles_to_pdb>20:3931,40:3932,41:3933,21:3934,22:3935,23:3936,24:3937,27:3938,28:3939,26:3940,29:3941,25:3942,30:3943,31:3944,32:3945,33:3946,38:3947,39:3948,37:3949,36:3950,35:3951,34:3952,19:3953,18:3954,42:3955,43:3956,17:3957,16:3958,11:3959,10:3960,12:3961,15:3962,13:3963,14:3964,9:3965,7:3966,8:3967,3:3968,2:3969,44:3970,1:3971,4:3972,5:3973,6:3974</smiles_to_pdb>
+    </mappings>
+  </bindingsite>
+  <bindingsite id="2" has_interactions="True">
+    <identifiers>
+      <longname>PNX</longname>
+      <ligtype>SMALLMOLECULE</ligtype>
+      <hetid>PNX</hetid>
+      <chain>X</chain>
+      <position>900</position>
+      <composite>False</composite>
+      <members>
+        <member id="1">PNX:X:900</member>
+      </members>
+      <smiles>CCCCCCC[CH2]=[CH2]C[CH2]#[CH2][CH2]#[CH2][C@@H]([CH2]=[CH3])[O]</smiles>
+      <inchikey></inchikey>
+    </identifiers>
+    <lig_properties>
+      <num_heavy_atoms>18</num_heavy_atoms>
+      <num_hbd>1</num_hbd>
+      <num_unpaired_hbd>1</num_unpaired_hbd>
+      <num_hba>1</num_hba>
+      <num_unpaired_hba>1</num_unpaired_hba>
+      <num_hal>0</num_hal>
+      <num_unpaired_hal>0</num_unpaired_hal>
+      <num_aromatic_rings>0</num_aromatic_rings>
+      <num_rotatable_bonds>8</num_rotatable_bonds>
+      <molweight>255.45920000000012</molweight>
+      <logp>0.0</logp>
+    </lig_properties>
+    <interacting_chains>
+      <interacting_chain id="1">A</interacting_chain>
+    </interacting_chains>
+    <bs_residues>
+      <bs_residue id="1" contact="True" min_dist="3.4" aa="LEU">191A</bs_residue>
+      <bs_residue id="2" contact="False" min_dist="7.1" aa="CYS">182A</bs_residue>
+      <bs_residue id="3" contact="False" min_dist="6.8" aa="LEU">142A</bs_residue>
+      <bs_residue id="4" contact="False" min_dist="6.2" aa="CYS">152A</bs_residue>
+      <bs_residue id="5" contact="False" min_dist="5.3" aa="ASN">95A</bs_residue>
+      <bs_residue id="6" contact="False" min_dist="7.5" aa="HIS">156A</bs_residue>
+      <bs_residue id="7" contact="False" min_dist="5.5" aa="VAL">186A</bs_residue>
+      <bs_residue id="8" contact="False" min_dist="4.9" aa="ILE">214A</bs_residue>
+      <bs_residue id="9" contact="False" min_dist="6.9" aa="GLY">218A</bs_residue>
+      <bs_residue id="10" contact="False" min_dist="3.9" aa="MET">143A</bs_residue>
+      <bs_residue id="11" contact="False" min_dist="5.4" aa="LYS">155A</bs_residue>
+      <bs_residue id="12" contact="False" min_dist="4.4" aa="PRO">183A</bs_residue>
+      <bs_residue id="13" contact="False" min_dist="5.8" aa="GLN">147A</bs_residue>
+      <bs_residue id="14" contact="False" min_dist="5.7" aa="THR">246A</bs_residue>
+      <bs_residue id="15" contact="True" min_dist="3.3" aa="ALA">140A</bs_residue>
+      <bs_residue id="16" contact="False" min_dist="2.8" aa="GLN">148A</bs_residue>
+      <bs_residue id="17" contact="False" min_dist="2.8" aa="TYR">151A</bs_residue>
+      <bs_residue id="18" contact="True" min_dist="3.0" aa="VAL">145A</bs_residue>
+      <bs_residue id="19" contact="False" min_dist="6.9" aa="HIS">209A</bs_residue>
+      <bs_residue id="20" contact="False" min_dist="3.9" aa="MET">213A</bs_residue>
+      <bs_residue id="21" contact="True" min_dist="2.9" aa="PHE">185A</bs_residue>
+      <bs_residue id="22" contact="False" min_dist="7.2" aa="SER">137A</bs_residue>
+      <bs_residue id="23" contact="False" min_dist="3.5" aa="ILE">190A</bs_residue>
+      <bs_residue id="24" contact="True" min_dist="3.0" aa="TYR">217A</bs_residue>
+      <bs_residue id="25" contact="True" min_dist="2.6" aa="LEU">139A</bs_residue>
+      <bs_residue id="26" contact="False" min_dist="7.0" aa="THR">188A</bs_residue>
+      <bs_residue id="27" contact="False" min_dist="3.1" aa="ILE">194A</bs_residue>
+      <bs_residue id="28" contact="False" min_dist="7.1" aa="LYS">211A</bs_residue>
+      <bs_residue id="29" contact="False" min_dist="3.1" aa="SER">138A</bs_residue>
+      <bs_residue id="30" contact="False" min_dist="2.6" aa="GLY">184A</bs_residue>
+      <bs_residue id="31" contact="False" min_dist="5.5" aa="PRO">144A</bs_residue>
+      <bs_residue id="32" contact="False" min_dist="6.9" aa="LEU">220A</bs_residue>
+      <bs_residue id="33" contact="False" min_dist="6.6" aa="ALA">146A</bs_residue>
+      <bs_residue id="34" contact="False" min_dist="6.1" aa="GLY">141A</bs_residue>
+      <bs_residue id="35" contact="False" min_dist="5.8" aa="SER">193A</bs_residue>
+      <bs_residue id="36" contact="False" min_dist="6.6" aa="ILE">245A</bs_residue>
+      <bs_residue id="37" contact="True" min_dist="2.6" aa="ILE">210A</bs_residue>
+    </bs_residues>
+    <interactions>
+      <hydrophobic_interactions>
+        <hydrophobic_interaction id="1">
+          <resnr>139</resnr>
+          <restype>LEU</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.85</dist>
+          <ligcarbonidx>4019</ligcarbonidx>
+          <protcarbonidx>2121</protcarbonidx>
+          <ligcoo>
+            <x>124.388</x>
+            <y>142.121</y>
+            <z>123.327</z>
+          </ligcoo>
+          <protcoo>
+            <x>122.871</x>
+            <y>138.712</y>
+            <z>122.378</z>
+          </protcoo>
+        </hydrophobic_interaction>
+        <hydrophobic_interaction id="2">
+          <resnr>140</resnr>
+          <restype>ALA</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.87</dist>
+          <ligcarbonidx>4020</ligcarbonidx>
+          <protcarbonidx>2140</protcarbonidx>
+          <ligcoo>
+            <x>124.048</x>
+            <y>142.713</y>
+            <z>124.696</z>
+          </ligcoo>
+          <protcoo>
+            <x>125.835</x>
+            <y>140.136</y>
+            <z>126.967</z>
+          </protcoo>
+        </hydrophobic_interaction>
+        <hydrophobic_interaction id="3">
+          <resnr>145</resnr>
+          <restype>VAL</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.54</dist>
+          <ligcarbonidx>4020</ligcarbonidx>
+          <protcarbonidx>2213</protcarbonidx>
+          <ligcoo>
+            <x>124.048</x>
+            <y>142.713</y>
+            <z>124.696</z>
+          </ligcoo>
+          <protcoo>
+            <x>127.176</x>
+            <y>144.010</y>
+            <z>125.721</z>
+          </protcoo>
+        </hydrophobic_interaction>
+        <hydrophobic_interaction id="4">
+          <resnr>185</resnr>
+          <restype>PHE</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.56</dist>
+          <ligcarbonidx>4011</ligcarbonidx>
+          <protcarbonidx>2788</protcarbonidx>
+          <ligcoo>
+            <x>120.614</x>
+            <y>142.178</y>
+            <z>126.463</z>
+          </ligcoo>
+          <protcoo>
+            <x>119.420</x>
+            <y>145.358</y>
+            <z>125.395</z>
+          </protcoo>
+        </hydrophobic_interaction>
+        <hydrophobic_interaction id="5">
+          <resnr>185</resnr>
+          <restype>PHE</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.45</dist>
+          <ligcarbonidx>4007</ligcarbonidx>
+          <protcarbonidx>2792</protcarbonidx>
+          <ligcoo>
+            <x>120.871</x>
+            <y>143.140</y>
+            <z>121.688</z>
+          </ligcoo>
+          <protcoo>
+            <x>119.226</x>
+            <y>145.837</y>
+            <z>123.079</z>
+          </protcoo>
+        </hydrophobic_interaction>
+        <hydrophobic_interaction id="6">
+          <resnr>185</resnr>
+          <restype>PHE</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.72</dist>
+          <ligcarbonidx>4023</ligcarbonidx>
+          <protcarbonidx>2790</protcarbonidx>
+          <ligcoo>
+            <x>123.229</x>
+            <y>146.258</y>
+            <z>125.928</z>
+          </ligcoo>
+          <protcoo>
+            <x>119.920</x>
+            <y>145.933</y>
+            <z>124.257</z>
+          </protcoo>
+        </hydrophobic_interaction>
+        <hydrophobic_interaction id="7">
+          <resnr>191</resnr>
+          <restype>LEU</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.94</dist>
+          <ligcarbonidx>4016</ligcarbonidx>
+          <protcarbonidx>2884</protcarbonidx>
+          <ligcoo>
+            <x>119.692</x>
+            <y>143.690</y>
+            <z>129.456</z>
+          </ligcoo>
+          <protcoo>
+            <x>116.080</x>
+            <y>145.274</y>
+            <z>129.374</z>
+          </protcoo>
+        </hydrophobic_interaction>
+        <hydrophobic_interaction id="8">
+          <resnr>210</resnr>
+          <restype>ILE</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.66</dist>
+          <ligcarbonidx>4023</ligcarbonidx>
+          <protcarbonidx>3194</protcarbonidx>
+          <ligcoo>
+            <x>123.229</x>
+            <y>146.258</y>
+            <z>125.928</z>
+          </ligcoo>
+          <protcoo>
+            <x>123.559</x>
+            <y>149.743</y>
+            <z>126.992</z>
+          </protcoo>
+        </hydrophobic_interaction>
+        <hydrophobic_interaction id="9">
+          <resnr>217</resnr>
+          <restype>TYR</restype>
+          <reschain>A</reschain>
+          <resnr_lig>900</resnr_lig>
+          <restype_lig>PNX</restype_lig>
+          <reschain_lig>X</reschain_lig>
+          <dist>3.63</dist>
+          <ligcarbonidx>4006</ligcarbonidx>
+          <protcarbonidx>3331</protcarbonidx>
+          <ligcoo>
+            <x>122.045</x>
+            <y>143.580</y>
+            <z>121.201</z>
+          </ligcoo>
+          <protcoo>
+            <x>121.104</x>
+            <y>146.045</y>
+            <z>118.703</z>
+          </protcoo>
+        </hydrophobic_interaction>
+      </hydrophobic_interactions>
+      <hydrogen_bonds/>
+      <water_bridges/>
+      <salt_bridges/>
+      <pi_stacks/>
+      <pi_cation_interactions/>
+      <halogen_bonds/>
+      <metal_complexes/>
+    </interactions>
+    <mappings>
+      <smiles_to_pdb>7:4005,8:4006,9:4007,10:4008,11:4009,12:4010,13:4011,14:4012,15:4013,18:4014,16:4016,17:4017,6:4018,5:4019,4:4020,3:4021,2:4022,1:4023</smiles_to_pdb>
+    </mappings>
+  </bindingsite>
+  <date_of_creation>2026/07/21</date_of_creation>
+  <citation_information>Schake,P. Bolz,SN. et al. PLIP 2025: introducing protein–protein interactions to the protein–ligand interaction profiler. Nucl. Acids Res. (10 May 2025), gkaf361. doi: 10.1093/nar/gkaf361</citation_information>
+  <maintainer_information>PharmAI GmbH (2020-2021) - www.pharm.ai - hello@pharm.ai</maintainer_information>
+  <mode>default</mode>
+  <pdbid>PANAXYNOL_COMPLEX_PROTEIN</pdbid>
+  <model>1</model>
+  <filetype>PDB</filetype>
+  <pdbfile>poses/8CVN/panaxynol_complex.pdb</pdbfile>
+  <pdbfixes>False</pdbfixes>
+  <filename>panaxynol_complex.pdb</filename>
+  <excluded_ligands/>
+  <covlinkages/>
+</report>

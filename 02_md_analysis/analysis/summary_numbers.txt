@@ -1,0 +1,78 @@
+
+==================== 9PFL_DHTI ====================
+  Potential(kJ/mol): mean=-4.294e+05 sd=727.8 drift(full run)=-83.68
+  TotalE(kJ/mol): mean=-3.459e+05 sd=967.5 drift(full run)=-75.54
+  Temp(K): mean=300 sd=1.841 drift(full run)=0.02924
+  Pressure(bar): mean=-0.4545 sd=163.7 drift(full run)=4.655
+  Volume(nm3): mean=322.9 sd=0.8504 drift(full run)=-0.1108
+  Density(kg/m3): mean=1032 sd=2.718 drift(full run)=0.3539
+  C7N=O7N: mean=1.2263 A sd=0.0195 A drift=-0.00034 A
+  Ligand internal RMSD: mean=0.369 A sd=0.072 A max=0.607 A
+  Ligand RMSD (pocket frame): mean=0.977 A sd=0.197 A max=1.872 A at t=16.1ns
+    first-10ns mean=1.028 A, last-10ns mean=0.936 A
+  Ligand COM displacement: mean=0.709 A max=1.753 A final=1.074 A
+  Ligand-protein mindist: mean=2.873 A sd=0.147 A max=3.370 A; frames>4.5A: 0/10001
+  Ser138: occ_full=99.8% occ_discard=99.8% mean_full=2.92+/-0.24A mean_discard=2.92+/-0.24A docking=2.89A
+  Tyr151: occ_full=72.7% occ_discard=73.0% mean_full=3.83+/-0.32A mean_discard=3.83+/-0.32A docking=3.45A
+  Lys155: occ_full=0.0% occ_discard=0.0% mean_full=6.70+/-0.38A mean_discard=6.70+/-0.37A docking=not-contacted
+  Phe185: occ_full=100.0% occ_discard=100.0% mean_full=3.27+/-0.14A mean_discard=3.27+/-0.14A docking=3.01A
+  Tyr217: occ_full=84.2% occ_discard=84.1% mean_full=3.74+/-0.27A mean_discard=3.74+/-0.28A docking=not-contacted
+  Ser138 Hbond: mean#=0.554 occ(>=1)=55.4%
+  Backbone RMSD: mean=0.749A sd=0.061A max=1.131A
+  RMSF overall: mean=0.536A median=0.505A max=1.345A@res126
+  RMSF Phe185(gro184)=0.340A  Tyr217(gro216)=0.653A
+  Rg: mean=17.938A sd=0.047A
+  DSSP alpha-helix: mean=110.6 first10ns=110.8 last10ns=110.7
+  DSSP beta-strand: mean=43.8 first10ns=43.8 last10ns=44.1
+
+==================== 9PFM_DHTI ====================
+  Potential(kJ/mol): mean=-4.797e+05 sd=766.9 drift(full run)=-146.1
+  TotalE(kJ/mol): mean=-3.872e+05 sd=1023 drift(full run)=-145.9
+  Temp(K): mean=300 sd=1.76 drift(full run)=0.0007239
+  Pressure(bar): mean=-0.05376 sd=150.2 drift(full run)=6.633
+  Volume(nm3): mean=358.9 sd=0.8889 drift(full run)=-0.1401
+  Density(kg/m3): mean=1029 sd=2.548 drift(full run)=0.4021
+  C7N=O7N: mean=1.2280 A sd=0.0195 A drift=-0.00013 A
+  Ligand internal RMSD: mean=0.279 A sd=0.096 A max=0.756 A
+  Ligand RMSD (pocket frame): mean=1.915 A sd=0.513 A max=3.854 A at t=19.7ns
+    first-10ns mean=1.027 A, last-10ns mean=2.346 A
+  Ligand COM displacement: mean=1.107 A max=2.847 A final=0.874 A
+  Ligand-protein mindist: mean=3.085 A sd=0.131 A max=3.507 A; frames>4.5A: 0/10001
+  Ser138: occ_full=83.0% occ_discard=83.8% mean_full=3.58+/-0.45A mean_discard=3.57+/-0.44A docking=2.83A
+  Tyr151: occ_full=97.0% occ_discard=96.9% mean_full=3.45+/-0.27A mean_discard=3.45+/-0.27A docking=3.60A
+  Lys155: occ_full=0.0% occ_discard=0.0% mean_full=7.56+/-0.58A mean_discard=7.72+/-0.46A docking=not-contacted
+  Phe185: occ_full=99.6% occ_discard=100.0% mean_full=3.25+/-0.18A mean_discard=3.21+/-0.14A docking=3.12A
+  Tyr217: occ_full=84.2% occ_discard=94.7% mean_full=3.75+/-0.80A mean_discard=3.51+/-0.33A docking=not-contacted
+  Ser138 Hbond: mean#=0.038 occ(>=1)=3.8%
+  Backbone RMSD: mean=1.222A sd=0.211A max=1.883A
+  RMSF overall: mean=0.738A median=0.588A max=6.843A@res259
+  RMSF Phe185(gro185)=0.417A  Tyr217(gro217)=1.224A
+  Rg: mean=18.119A sd=0.060A
+  DSSP alpha-helix: mean=110.0 first10ns=110.8 last10ns=106.7
+  DSSP beta-strand: mean=43.6 first10ns=43.3 last10ns=44.0
+
+==================== 8CVN_DHTI ====================
+  Potential(kJ/mol): mean=-4.61e+05 sd=759.1 drift(full run)=-210.2
+  TotalE(kJ/mol): mean=-3.719e+05 sd=1015 drift(full run)=-204.7
+  Temp(K): mean=300 sd=1.794 drift(full run)=0.01862
+  Pressure(bar): mean=1.151 sd=154.8 drift(full run)=-1.878
+  Volume(nm3): mean=345.6 sd=0.8883 drift(full run)=-0.1354
+  Density(kg/m3): mean=1030 sd=2.647 drift(full run)=0.4035
+  C7N=O7N: mean=1.2276 A sd=0.0194 A drift=0.00209 A
+  Ligand internal RMSD: mean=0.342 A sd=0.104 A max=0.767 A
+  Ligand RMSD (pocket frame): mean=7.489 A sd=1.670 A max=10.925 A at t=97.2ns
+    first-10ns mean=4.595 A, last-10ns mean=9.364 A
+  Ligand COM displacement: mean=3.851 A max=9.000 A final=6.486 A
+  Ligand-protein mindist: mean=3.056 A sd=0.148 A max=3.540 A; frames>4.5A: 0/10001
+  Ser138: occ_full=45.6% occ_discard=50.6% mean_full=4.69+/-1.74A mean_discard=4.38+/-1.49A docking=not-contacted
+  Tyr151: occ_full=45.7% occ_discard=50.8% mean_full=5.07+/-2.08A mean_discard=4.66+/-1.73A docking=not-contacted
+  Lys155: occ_full=0.0% occ_discard=0.0% mean_full=8.38+/-1.68A mean_discard=8.06+/-1.43A docking=not-contacted
+  Phe185: occ_full=98.3% occ_discard=98.5% mean_full=3.27+/-0.29A mean_discard=3.24+/-0.29A docking=3.16A
+  Tyr217: occ_full=98.5% occ_discard=98.4% mean_full=3.34+/-0.23A mean_discard=3.35+/-0.24A docking=3.52A
+  Ser138 Hbond: mean#=0.045 occ(>=1)=4.5%
+  Backbone RMSD: mean=1.049A sd=0.174A max=1.547A
+  RMSF overall: mean=0.669A median=0.603A max=1.474A@res202
+  RMSF Phe185(gro185)=0.485A  Tyr217(gro217)=0.887A
+  Rg: mean=18.065A sd=0.063A
+  DSSP alpha-helix: mean=114.4 first10ns=115.2 last10ns=113.0
+  DSSP beta-strand: mean=43.1 first10ns=42.8 last10ns=42.8

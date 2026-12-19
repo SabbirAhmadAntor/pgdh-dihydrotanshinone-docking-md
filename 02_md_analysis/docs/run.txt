@@ -1,0 +1,78 @@
+# ============================================================
+# 0. Set the system name (change this line only)
+# ============================================================
+SYSTEM="9PFL_DHTI"
+
+# ============================================================
+# 1. Navigate to working directory
+# ============================================================
+cd ~/Downloads/md_15pgdh/$SYSTEM/gromacs
+
+# ============================================================
+# 2. Define input paths and flags
+# ============================================================
+TOP="${SYSTEM}.top"
+GRO="${SYSTEM}.gro"
+NDX="index.ndx"
+MDP="$HOME/Downloads/md_15pgdh/run_inputs/mdp"
+
+CPU_FLAGS="-ntmpi 1 -ntomp 28"
+GPU_FLAGS="-nb gpu -pme gpu -ntmpi 1 -ntomp 28"
+
+# ============================================================
+# 3. Clean up leftover .tpr files from previous runs
+# ============================================================
+rm -f ./*.tpr
+
+# ============================================================
+# Stage 1: Energy Minimization (CPU only)
+# ============================================================
+gmx grompp -f "$MDP/em.mdp" -c "$GRO" -p "$TOP" -o em.tpr -maxwarn 1
+gmx mdrun -deffnm em $CPU_FLAGS
+
+# ============================================================
+# Stage 2: NVT Equilibration (GPU)
+# ============================================================
+gmx grompp -f "$MDP/nvt.mdp" -c em.gro -r em.gro -p "$TOP" -n "$NDX" -o nvt.tpr -maxwarn 1
+gmx mdrun -deffnm nvt $GPU_FLAGS
+
+# ============================================================
+# Stage 3: NPT Equilibration (4 restraint-release stages, GPU)
+# ============================================================
+gmx grompp -f "$MDP/npt1.mdp" -c nvt.gro -r nvt.gro -t nvt.cpt -p "$TOP" -n "$NDX" -o npt1.tpr -maxwarn 1
+gmx mdrun -deffnm npt1 $GPU_FLAGS
+
+gmx grompp -f "$MDP/npt2.mdp" -c npt1.gro -r npt1.gro -t npt1.cpt -p "$TOP" -n "$NDX" -o npt2.tpr -maxwarn 1
+gmx mdrun -deffnm npt2 $GPU_FLAGS
+
+gmx grompp -f "$MDP/npt3.mdp" -c npt2.gro -r npt2.gro -t npt2.cpt -p "$TOP" -n "$NDX" -o npt3.tpr -maxwarn 1
+gmx mdrun -deffnm npt3 $GPU_FLAGS
+
+gmx grompp -f "$MDP/npt4.mdp" -c npt3.gro -t npt3.cpt -p "$TOP" -n "$NDX" -o npt4.tpr -maxwarn 1
+gmx mdrun -deffnm npt4 $GPU_FLAGS
+
+# ============================================================
+# Stage 4: Production MD (100 ns, GPU)
+# ============================================================
+gmx grompp -f "$MDP/md.mdp" -c npt4.gro -t npt4.cpt -p "$TOP" -n "$NDX" -o md.tpr -maxwarn 1
+gmx mdrun -deffnm md $GPU_FLAGS
+
+
+
+
+
+
+# resume
+gmx mdrun -deffnm md -cpi md.cpt $GPU_FLAGS
+
+
+
+watch -n 1 '
+LOG=~/Downloads/md_15pgdh/9PFM_DHTI/gromacs/md.log
+LINE=$(grep -A1 "^ *Step *Time" "$LOG" | tail -2 | tail -1)
+CURRENT_PS=$(echo "$LINE" | awk "{print \$2}")
+echo "Current time (ps): $CURRENT_PS"
+echo "Percent complete: $(echo "scale=2; $CURRENT_PS/100000*100" | bc)%"
+'
+
+

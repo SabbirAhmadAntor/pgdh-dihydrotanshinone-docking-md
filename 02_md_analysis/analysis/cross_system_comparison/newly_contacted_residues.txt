@@ -1,0 +1,55 @@
+
+=== 9PFL_DHTI (residues >=30% occupancy, original PDB numbering) ===
+   138  100.0%
+   139  100.0%
+   140  100.0%  NEW (not in docking Table S1 contact set)
+   145  100.0%
+   148  100.0%  NEW (not in docking Table S1 contact set)
+   185  100.0%
+   194   99.9%
+   184   99.8%  NEW (not in docking Table S1 contact set)
+    95   99.4%  NEW (not in docking Table S1 contact set)
+   210   99.4%
+   151   98.1%  NEW (not in docking Table S1 contact set)
+   190   96.5%
+   213   94.3%  NEW (not in docking Table S1 contact set)
+   217   91.8%  NEW (not in docking Table S1 contact set)
+   200   84.0%  NEW (not in docking Table S1 contact set)
+   191   75.1%  NEW (not in docking Table S1 contact set)
+   143   73.7%  NEW (not in docking Table S1 contact set)
+   183   69.8%
+   193   37.8%  NEW (not in docking Table S1 contact set)
+
+=== 9PFM_DHTI (residues >=30% occupancy, original PDB numbering) ===
+   145  100.0%
+   185  100.0%
+   151   99.4%
+   139   99.2%  NEW (not in docking Table S1 contact set)
+   148   98.8%
+   140   98.6%
+   210   97.9%
+    95   95.5%  NEW (not in docking Table S1 contact set)
+   190   94.2%  NEW (not in docking Table S1 contact set)
+   213   92.9%  NEW (not in docking Table S1 contact set)
+   138   91.6%
+   194   90.6%  NEW (not in docking Table S1 contact set)
+   184   90.5%  NEW (not in docking Table S1 contact set)
+   143   89.9%  NEW (not in docking Table S1 contact set)
+   217   89.5%  NEW (not in docking Table S1 contact set)
+   147   30.4%  NEW (not in docking Table S1 contact set)
+
+=== 8CVN_DHTI (residues >=30% occupancy, original PDB numbering) ===
+   139  100.0%
+   185   99.4%
+   143   99.2%  NEW (not in docking Table S1 contact set)
+   217   99.1%
+   145   97.9%  NEW (not in docking Table S1 contact set)
+   184   97.8%  NEW (not in docking Table S1 contact set)
+   140   89.1%  NEW (not in docking Table S1 contact set)
+   213   73.0%  NEW (not in docking Table S1 contact set)
+   246   62.0%  NEW (not in docking Table S1 contact set)
+   151   61.9%  NEW (not in docking Table S1 contact set)
+   148   57.1%  NEW (not in docking Table S1 contact set)
+   138   52.4%  NEW (not in docking Table S1 contact set)
+   190   35.5%  NEW (not in docking Table S1 contact set)
+    95   32.3%  NEW (not in docking Table S1 contact set)

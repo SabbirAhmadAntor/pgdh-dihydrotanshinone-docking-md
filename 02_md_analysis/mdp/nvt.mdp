@@ -1,0 +1,57 @@
+; ============================================================
+; nvt.mdp -- NVT equilibration, 100 ps, 300 K
+; Position restraints on protein + ligand heavy atoms (POSRES_FC set via -D)
+; 15-PGDH / dihydrotanshinone I (DHT-I) MD project
+; Validated against GROMACS 2026.0 (conda-forge build)
+; ============================================================
+
+define          = -DPOSRES -DPOSRES_FC=1000  ; full-strength restraints (kJ/mol/nm^2)
+
+; --- Run control ---
+integrator      = md
+dt              = 0.002     ; 2 fs timestep (safe because h-bonds are constrained, see below)
+nsteps          = 50000     ; 50000 * 2 fs = 100 ps
+
+; --- Bond constraints ---
+constraints             = h-bonds   ; constrain bonds to hydrogen
+constraint-algorithm    = LINCS
+lincs_order             = 4
+lincs_iter              = 1
+
+; --- Neighbour searching ---
+cutoff-scheme   = Verlet
+nstlist         = 20
+pbc             = xyz
+rlist           = 1.0
+
+; --- Electrostatics / van der Waals ---
+coulombtype     = PME
+rcoulomb        = 1.0
+vdwtype         = cut-off
+rvdw            = 1.0
+DispCorr        = EnerPres
+
+; --- Temperature coupling: whole system at 300 K ---
+tcoupl          = V-rescale
+tc-grps         = Protein_Cofactor_Ligand Water_and_ions
+tau_t           = 0.1     0.1
+ref_t           = 300     300
+
+; --- No pressure coupling in NVT ---
+pcoupl          = no
+
+; --- Initial velocities ---
+gen_vel         = yes
+gen_temp        = 300
+gen_seed        = -1      ; generate a new random seed each run
+
+; --- Output control ---
+nstxout         = 5000
+nstvout         = 5000
+nstenergy       = 500
+nstlog          = 500
+
+; NOTE: tc-grps above assumes an index file defining groups
+;       "Protein_Cofactor_Ligand" and "Water_and_ions" (see README /
+;       gmx make_ndx instructions). Substitute "Protein" and "Non-Protein"
+;       (gmx's own defaults) if a custom index file is not built.

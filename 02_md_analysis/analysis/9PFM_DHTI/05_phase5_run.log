@@ -1,0 +1,4 @@
+[9PFM_DHTI] 1. Protein backbone RMSD (fit=calc=Backbone)
+[9PFM_DHTI] 2. Per-residue RMSF (C-alpha, fit+calc both on C-alpha per gmx rmsf convention)
+[9PFM_DHTI] 3. Radius of gyration (Protein)
+[9PFM_DHTI] Phase 5 done

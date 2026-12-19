@@ -1,0 +1,65 @@
+=== 9PFL ===
+Affinity across 15 seeds: mean -8.931, sd 0.015, range [-8.957, -8.882] kcal/mol
+  seed  1: -8.925 kcal/mol
+  seed  2: -8.882 kcal/mol
+  seed  3: -8.957 kcal/mol
+  seed  4: -8.936 kcal/mol
+  seed  5: -8.935 kcal/mol
+  seed  6: -8.932 kcal/mol
+  seed  7: -8.926 kcal/mol
+  seed  8: -8.934 kcal/mol
+  seed  9: -8.932 kcal/mol
+  seed 10: -8.931 kcal/mol
+  seed 11: -8.929 kcal/mol
+  seed 12: -8.931 kcal/mol
+  seed 13: -8.938 kcal/mol
+  seed 14: -8.939 kcal/mol
+  seed 15: -8.936 kcal/mol
+Dominant cluster: consensus = seed 1 (affinity -8.925); 15 of 15 seeds within 2.0 A of it: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+Spread within the 15 poses: max distance from consensus = 0.074 A; max pairwise RMSD among all 15 = 0.102 A
+RMSD of consensus pose to previously reported top pose (seed 42, affinity -8.94): 0.026 A
+Key contacts in consensus pose: Ser138: kept (min 2.90 A); Tyr151: kept (min 3.47 A); Lys155: LOST (min 6.77 A); Phe185: kept (min 3.01 A); Tyr217: LOST (min 4.60 A)
+
+=== 9PFM ===
+Affinity across 15 seeds: mean -9.555, sd 0.013, range [-9.578, -9.535] kcal/mol
+  seed  1: -9.538 kcal/mol
+  seed  2: -9.566 kcal/mol
+  seed  3: -9.555 kcal/mol
+  seed  4: -9.554 kcal/mol
+  seed  5: -9.565 kcal/mol
+  seed  6: -9.558 kcal/mol
+  seed  7: -9.556 kcal/mol
+  seed  8: -9.563 kcal/mol
+  seed  9: -9.535 kcal/mol
+  seed 10: -9.543 kcal/mol
+  seed 11: -9.553 kcal/mol
+  seed 12: -9.578 kcal/mol
+  seed 13: -9.536 kcal/mol
+  seed 14: -9.569 kcal/mol
+  seed 15: -9.553 kcal/mol
+Dominant cluster: consensus = seed 1 (affinity -9.538); 15 of 15 seeds within 2.0 A of it: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+Spread within the 15 poses: max distance from consensus = 0.108 A; max pairwise RMSD among all 15 = 0.123 A
+RMSD of consensus pose to previously reported top pose (seed 42, affinity -9.56): 0.044 A
+Key contacts in consensus pose: Ser138: kept (min 2.79 A); Tyr151: kept (min 3.61 A); Lys155: LOST (min 6.68 A); Phe185: kept (min 3.14 A); Tyr217: LOST (min 6.31 A)
+
+=== 8CVN ===
+Affinity across 15 seeds: mean -10.515, sd 0.015, range [-10.540, -10.490] kcal/mol
+  seed  1: -10.510 kcal/mol
+  seed  2: -10.540 kcal/mol
+  seed  3: -10.510 kcal/mol
+  seed  4: -10.530 kcal/mol
+  seed  5: -10.520 kcal/mol
+  seed  6: -10.500 kcal/mol
+  seed  7: -10.490 kcal/mol
+  seed  8: -10.520 kcal/mol
+  seed  9: -10.510 kcal/mol
+  seed 10: -10.500 kcal/mol
+  seed 11: -10.520 kcal/mol
+  seed 12: -10.520 kcal/mol
+  seed 13: -10.540 kcal/mol
+  seed 14: -10.520 kcal/mol
+  seed 15: -10.500 kcal/mol
+Dominant cluster: consensus = seed 1 (affinity -10.510); 15 of 15 seeds within 2.0 A of it: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+Spread within the 15 poses: max distance from consensus = 0.142 A; max pairwise RMSD among all 15 = 0.176 A
+RMSD of consensus pose to previously reported top pose (seed 42, affinity -10.5): 0.092 A
+Key contacts in consensus pose: Ser138: LOST (min 4.21 A); Tyr151: LOST (min 6.95 A); Lys155: LOST (min 8.80 A); Phe185: kept (min 3.14 A); Tyr217: kept (min 3.55 A)

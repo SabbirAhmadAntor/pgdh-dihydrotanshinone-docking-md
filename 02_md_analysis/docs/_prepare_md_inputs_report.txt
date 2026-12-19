@@ -1,0 +1,68 @@
+======================================================================
+SYSTEM 9PFL
+======================================================================
+Non-protein, non-cofactor HETATM residues in chain A (excluded from protein.pdb): ['A1CH2', 'EDO', 'GOL', 'HOH', 'IOD']
+  (of which ['A1CH2'] is/are this structure's own co-crystallized inhibitor, correctly excluded -- DHT-I is not co-crystallized here, it is the docked pose used below)
+protein.pdb: 255 residues, 1946 heavy atoms, residue range 2-256
+  No numbering gaps in chain A (no missing residues / chain breaks detected).
+  Alternate-conformer atoms present in mmCIF and resolved to altloc A: 30 atoms dropped (kept altloc A / blank only)
+  No missing side-chain heavy atoms detected (standard atom set complete for every residue).
+cofactor.pdb: NAD+ (oxidized nicotinamide adenine dinucleotide), PDB chemical component NAD, residue code NAD302, 44 heavy atoms (no explicit H -- consistent with protein.pdb, the MD setup tool / force-field template adds them)
+  Bond-order check (reference only, via RCSB SMILES for NAD): reconstructed formula C21H27N7O14P2 (RCSB C21 H27 N7 O14 P2), formal charge 0 -> cofactor_bondorders_reference.sdf
+ligand top-pose affinity from docked PDBQT (mode 1): -8.938 kcal/mol (expected -8.938) -> MATCH
+ligand reconstructed formula: C18H14O3, atom count (incl. H): 35, formal net charge: 0 -> MATCH C18H14O3
+ligand.sdf / ligand.pdb written: 35 atoms (all H included), residue code DTI (arbitrary, not an official PDB component), chain A, resnum 1
+  Cross-check vs existing docked complex (poses/dihydrotanshinone_I_complex.pdb): 21 heavy atoms, max pairwise-sorted coordinate difference 0.000 A (sorted-order sanity check, not atom-matched)
+complex.pdb written: chain A = protein (1946 heavy atoms), chain B = cofactor (44 heavy atoms, resnum 302), chain C = ligand (35 atoms incl. H, resnum 1)
+  No steric clashes (<1.5 A) between ligand and protein heavy atoms.
+  No steric clashes (<1.5 A) between cofactor and protein heavy atoms.
+  Key-residue contact check (<=4.0 A to ligand, expected: [('SER', 138), ('PHE', 185)]):
+    SER138: CONTACT (min 2.89 A)
+    PHE185: CONTACT (min 3.01 A)
+
+======================================================================
+SYSTEM 9PFM
+======================================================================
+Non-protein, non-cofactor HETATM residues in chain A (excluded from protein.pdb): ['EDO', 'HOH', 'SWL']
+  (of which ['SWL'] is/are this structure's own co-crystallized inhibitor, correctly excluded -- DHT-I is not co-crystallized here, it is the docked pose used below)
+protein.pdb: 259 residues, 1974 heavy atoms, residue range 1-259
+  No numbering gaps in chain A (no missing residues / chain breaks detected).
+  Alternate-conformer atoms present in mmCIF and resolved to altloc A: 35 atoms dropped (kept altloc A / blank only)
+  No missing side-chain heavy atoms detected (standard atom set complete for every residue).
+cofactor.pdb: NAD+ (oxidized nicotinamide adenine dinucleotide), PDB chemical component NAD, residue code NAD301, 44 heavy atoms (no explicit H -- consistent with protein.pdb, the MD setup tool / force-field template adds them)
+  Bond-order check (reference only, via RCSB SMILES for NAD): reconstructed formula C21H27N7O14P2 (RCSB C21 H27 N7 O14 P2), formal charge 0 -> cofactor_bondorders_reference.sdf
+ligand top-pose affinity from docked PDBQT (mode 1): -9.559 kcal/mol (expected -9.559) -> MATCH
+ligand reconstructed formula: C18H14O3, atom count (incl. H): 35, formal net charge: 0 -> MATCH C18H14O3
+ligand.sdf / ligand.pdb written: 35 atoms (all H included), residue code DTI (arbitrary, not an official PDB component), chain A, resnum 1
+  Cross-check vs existing docked complex (poses/9PFM/dihydrotanshinone_I_complex.pdb): 21 heavy atoms, max pairwise-sorted coordinate difference 0.000 A (sorted-order sanity check, not atom-matched)
+complex.pdb written: chain A = protein (1974 heavy atoms), chain B = cofactor (44 heavy atoms, resnum 301), chain C = ligand (35 atoms incl. H, resnum 1)
+  No steric clashes (<1.5 A) between ligand and protein heavy atoms.
+  No steric clashes (<1.5 A) between cofactor and protein heavy atoms.
+  Key-residue contact check (<=4.0 A to ligand, expected: [('SER', 138), ('TYR', 151), ('PHE', 185)]):
+    SER138: CONTACT (min 2.83 A)
+    TYR151: CONTACT (min 3.60 A)
+    PHE185: CONTACT (min 3.12 A)
+
+======================================================================
+SYSTEM 8CVN
+======================================================================
+Non-protein, non-cofactor HETATM residues in chain A (excluded from protein.pdb): ['SWL']
+  (of which ['SWL'] is/are this structure's own co-crystallized inhibitor, correctly excluded -- DHT-I is not co-crystallized here, it is the docked pose used below)
+protein.pdb: 256 residues, 1955 heavy atoms, residue range 1-256
+  No numbering gaps in chain A (no missing residues / chain breaks detected).
+  Alternate-conformer atoms present in mmCIF and resolved to altloc A: 0 atoms dropped (kept altloc A / blank only)
+  No missing side-chain heavy atoms detected (standard atom set complete for every residue).
+cofactor.pdb: NADH (reduced, 1,4-dihydronicotinamide adenine dinucleotide), PDB chemical component NAI, residue code NAI301, 44 heavy atoms (no explicit H -- consistent with protein.pdb, the MD setup tool / force-field template adds them)
+  Bond-order check (reference only, via RCSB SMILES for NAI): reconstructed formula C21H29N7O14P2 (RCSB C21 H29 N7 O14 P2), formal charge 0 -> cofactor_bondorders_reference.sdf
+ligand top-pose affinity from docked PDBQT (mode 1): -10.500 kcal/mol (expected -10.500) -> MATCH
+ligand reconstructed formula: C18H14O3, atom count (incl. H): 35, formal net charge: 0 -> MATCH C18H14O3
+ligand.sdf / ligand.pdb written: 35 atoms (all H included), residue code DTI (arbitrary, not an official PDB component), chain A, resnum 1
+  Cross-check vs existing docked complex (poses/8CVN/dihydrotanshinone_I_complex.pdb): 21 heavy atoms, max pairwise-sorted coordinate difference 0.000 A (sorted-order sanity check, not atom-matched)
+complex.pdb written: chain A = protein (1955 heavy atoms), chain B = cofactor (44 heavy atoms, resnum 301), chain C = ligand (35 atoms incl. H, resnum 1)
+  No steric clashes (<1.5 A) between ligand and protein heavy atoms.
+  No steric clashes (<1.5 A) between cofactor and protein heavy atoms.
+  Key-residue contact check (<=4.0 A to ligand, expected: [('PHE', 185), ('TYR', 217)]):
+    PHE185: CONTACT (min 3.16 A)
+    TYR217: CONTACT (min 3.52 A)
+
+ALL SYSTEMS DONE

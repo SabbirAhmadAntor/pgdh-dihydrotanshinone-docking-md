@@ -1,0 +1,51 @@
+; ============================================================
+; npt4.mdp -- NPT equilibration, stage 4/4 (250 ps), 1 bar, 300 K
+; Restraints fully released (no -DPOSRES) -- bridges into production.
+; Switches to Parrinello-Rahman barostat (Berendsen is not appropriate once
+; restraints are off / for anything used to draw ensemble-average conclusions).
+; grompp still accepts -r/-c the same as the other stages; -r is simply
+; unused since POSRES is not defined here.
+; Continues from npt3.mdp checkpoint.
+; 15-PGDH / dihydrotanshinone I (DHT-I) MD project
+; Validated against GROMACS 2026.0 (conda-forge build)
+; ============================================================
+
+
+integrator      = md
+dt              = 0.002
+nsteps          = 125000    ; 250 ps
+
+continuation    = yes
+gen_vel         = no
+
+constraints             = h-bonds
+constraint-algorithm    = LINCS
+lincs_order             = 4
+lincs_iter              = 1
+
+cutoff-scheme   = Verlet
+nstlist         = 20
+pbc             = xyz
+rlist           = 1.0
+
+coulombtype     = PME
+rcoulomb        = 1.0
+vdwtype         = cut-off
+rvdw            = 1.0
+DispCorr        = EnerPres
+
+tcoupl          = V-rescale
+tc-grps         = Protein_Cofactor_Ligand Water_and_ions
+tau_t           = 0.1     0.1
+ref_t           = 300     300
+
+pcoupl          = Parrinello-Rahman
+pcoupltype      = isotropic
+tau_p           = 2.0
+ref_p           = 1.0
+compressibility = 4.5e-5
+
+nstxout         = 5000
+nstvout         = 5000
+nstenergy       = 500
+nstlog          = 500

@@ -1,0 +1,14 @@
+source leaprc.protein.ff14SB
+source leaprc.water.tip3p
+source leaprc.gaff2
+loadamberparams /home/antor/md_15pgdh/_build/ligand_params/DTI.frcmod
+loadoff /home/antor/md_15pgdh/_build/ligand_params/DTI.lib
+loadamberparams /home/antor/md_15pgdh/_build/cofactor_params/frcmod.NAD
+loadoff /home/antor/md_15pgdh/_build/cofactor_params/NAD.lib
+mol = loadpdb /home/antor/md_15pgdh/9PFL_DHTI/complex.pdb
+check mol
+charge mol
+solvatebox mol TIP3PBOX 10.0
+charge mol
+savepdb mol dry_solvated.pdb
+quit

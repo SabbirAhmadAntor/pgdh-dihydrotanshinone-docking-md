@@ -1,0 +1,171 @@
+=== 9PFL_DHTI ===
+  CA Kabsch fit RMSD: mean=0.767 sd=0.061 A
+    t=  0-  5 ns: lig_RMSD=  1.00+/- 0.21 A | centroid=  0.68+/- 0.21 A
+    t=  5- 10 ns: lig_RMSD=  1.05+/- 0.19 A | centroid=  0.78+/- 0.21 A
+    t= 10- 20 ns: lig_RMSD=  1.02+/- 0.20 A | centroid=  0.80+/- 0.22 A
+    t= 20- 30 ns: lig_RMSD=  0.98+/- 0.20 A | centroid=  0.75+/- 0.23 A
+    t= 30- 40 ns: lig_RMSD=  1.01+/- 0.18 A | centroid=  0.76+/- 0.21 A
+    t= 40- 50 ns: lig_RMSD=  0.97+/- 0.19 A | centroid=  0.70+/- 0.21 A
+    t= 50- 60 ns: lig_RMSD=  0.99+/- 0.20 A | centroid=  0.69+/- 0.21 A
+    t= 60- 65 ns: lig_RMSD=  0.99+/- 0.17 A | centroid=  0.74+/- 0.21 A
+    t= 65- 70 ns: lig_RMSD=  0.95+/- 0.18 A | centroid=  0.70+/- 0.21 A
+    t= 70- 80 ns: lig_RMSD=  0.95+/- 0.19 A | centroid=  0.70+/- 0.22 A
+    t= 80- 90 ns: lig_RMSD=  0.88+/- 0.20 A | centroid=  0.60+/- 0.21 A
+    t= 90-100 ns: lig_RMSD=  0.93+/- 0.19 A | centroid=  0.69+/- 0.23 A
+  FULL: lig_RMSD=0.97+/-0.20 A, centroid=0.71+/-0.22 A
+  First5ns: lig_RMSD=1.00 A centroid=0.68 A
+  Last35ns(65-100): lig_RMSD=0.93+/-0.19 A centroid=0.67+/-0.22 A
+  Last10ns(90-100): lig_RMSD=0.93+/-0.19 A centroid=0.69+/-0.23 A
+
+=== 9PFL_DHTI_2 ===
+  CA Kabsch fit RMSD: mean=0.826 sd=0.066 A
+    t=  0-  5 ns: lig_RMSD=  1.03+/- 0.19 A | centroid=  0.78+/- 0.22 A
+    t=  5- 10 ns: lig_RMSD=  1.07+/- 0.20 A | centroid=  0.85+/- 0.23 A
+    t= 10- 20 ns: lig_RMSD=  1.00+/- 0.19 A | centroid=  0.76+/- 0.22 A
+    t= 20- 30 ns: lig_RMSD=  0.97+/- 0.20 A | centroid=  0.74+/- 0.21 A
+    t= 30- 40 ns: lig_RMSD=  1.00+/- 0.19 A | centroid=  0.78+/- 0.22 A
+    t= 40- 50 ns: lig_RMSD=  1.04+/- 0.21 A | centroid=  0.77+/- 0.23 A
+    t= 50- 60 ns: lig_RMSD=  1.01+/- 0.22 A | centroid=  0.77+/- 0.24 A
+    t= 60- 65 ns: lig_RMSD=  1.01+/- 0.20 A | centroid=  0.79+/- 0.23 A
+    t= 65- 70 ns: lig_RMSD=  0.99+/- 0.19 A | centroid=  0.76+/- 0.23 A
+    t= 70- 80 ns: lig_RMSD=  1.04+/- 0.23 A | centroid=  0.72+/- 0.22 A
+    t= 80- 90 ns: lig_RMSD=  0.96+/- 0.21 A | centroid=  0.68+/- 0.20 A
+    t= 90-100 ns: lig_RMSD=  0.99+/- 0.19 A | centroid=  0.74+/- 0.22 A
+  FULL: lig_RMSD=1.01+/-0.21 A, centroid=0.75+/-0.23 A
+  First5ns: lig_RMSD=1.03 A centroid=0.78 A
+  Last35ns(65-100): lig_RMSD=1.00+/-0.21 A centroid=0.72+/-0.22 A
+  Last10ns(90-100): lig_RMSD=0.99+/-0.19 A centroid=0.74+/-0.22 A
+
+=== 9PFL_DHTI_3 ===
+  CA Kabsch fit RMSD: mean=1.025 sd=0.105 A
+    t=  0-  5 ns: lig_RMSD=  1.11+/- 0.22 A | centroid=  0.73+/- 0.23 A
+    t=  5- 10 ns: lig_RMSD=  1.21+/- 0.26 A | centroid=  0.88+/- 0.28 A
+    t= 10- 20 ns: lig_RMSD=  1.20+/- 0.25 A | centroid=  0.93+/- 0.28 A
+    t= 20- 30 ns: lig_RMSD=  1.20+/- 0.29 A | centroid=  0.88+/- 0.27 A
+    t= 30- 40 ns: lig_RMSD=  1.48+/- 0.37 A | centroid=  1.09+/- 0.28 A
+    t= 40- 50 ns: lig_RMSD=  1.24+/- 0.28 A | centroid=  0.94+/- 0.25 A
+    t= 50- 60 ns: lig_RMSD=  1.27+/- 0.30 A | centroid=  0.94+/- 0.24 A
+    t= 60- 65 ns: lig_RMSD=  1.43+/- 0.35 A | centroid=  0.95+/- 0.25 A
+    t= 65- 70 ns: lig_RMSD=  1.44+/- 0.36 A | centroid=  0.95+/- 0.25 A
+    t= 70- 80 ns: lig_RMSD=  1.32+/- 0.32 A | centroid=  0.95+/- 0.25 A
+    t= 80- 90 ns: lig_RMSD=  1.67+/- 0.34 A | centroid=  1.15+/- 0.26 A
+    t= 90-100 ns: lig_RMSD=  1.59+/- 0.34 A | centroid=  1.18+/- 0.26 A
+  FULL: lig_RMSD=1.36+/-0.35 A, centroid=0.98+/-0.28 A
+  First5ns: lig_RMSD=1.11 A centroid=0.73 A
+  Last35ns(65-100): lig_RMSD=1.51+/-0.37 A centroid=1.07+/-0.28 A
+  Last10ns(90-100): lig_RMSD=1.59+/-0.34 A centroid=1.17+/-0.26 A
+
+=== 9PFM_DHTI ===
+  CA Kabsch fit RMSD: mean=0.952 sd=0.125 A
+    t=  0-  5 ns: lig_RMSD=  5.80+/- 0.12 A | centroid=  1.16+/- 0.37 A
+    t=  5- 10 ns: lig_RMSD=  5.65+/- 0.11 A | centroid=  1.06+/- 0.33 A
+    t= 10- 20 ns: lig_RMSD=  5.77+/- 0.15 A | centroid=  1.35+/- 0.35 A
+    t= 20- 30 ns: lig_RMSD=  5.94+/- 0.13 A | centroid=  1.66+/- 0.34 A
+    t= 30- 40 ns: lig_RMSD=  5.89+/- 0.08 A | centroid=  1.18+/- 0.52 A
+    t= 40- 50 ns: lig_RMSD=  5.93+/- 0.09 A | centroid=  1.31+/- 0.51 A
+    t= 50- 60 ns: lig_RMSD=  5.91+/- 0.07 A | centroid=  0.93+/- 0.37 A
+    t= 60- 65 ns: lig_RMSD=  5.95+/- 0.09 A | centroid=  1.52+/- 0.30 A
+    t= 65- 70 ns: lig_RMSD=  5.92+/- 0.07 A | centroid=  1.04+/- 0.46 A
+    t= 70- 80 ns: lig_RMSD=  5.90+/- 0.04 A | centroid=  0.80+/- 0.24 A
+    t= 80- 90 ns: lig_RMSD=  5.89+/- 0.04 A | centroid=  0.69+/- 0.22 A
+    t= 90-100 ns: lig_RMSD=  5.90+/- 0.04 A | centroid=  0.69+/- 0.28 A
+  FULL: lig_RMSD=5.88+/-0.12 A, centroid=1.10+/-0.48 A
+  First5ns: lig_RMSD=5.80 A centroid=1.16 A
+  Last35ns(65-100): lig_RMSD=5.90+/-0.05 A centroid=0.77+/-0.31 A
+  Last10ns(90-100): lig_RMSD=5.90+/-0.04 A centroid=0.69+/-0.28 A
+
+=== 9PFM_DHTI_2 ===
+  CA Kabsch fit RMSD: mean=0.823 sd=0.085 A
+    t=  0-  5 ns: lig_RMSD=  5.68+/- 0.10 A | centroid=  0.99+/- 0.30 A
+    t=  5- 10 ns: lig_RMSD=  5.72+/- 0.11 A | centroid=  1.21+/- 0.26 A
+    t= 10- 20 ns: lig_RMSD=  5.79+/- 0.14 A | centroid=  1.30+/- 0.32 A
+    t= 20- 30 ns: lig_RMSD=  5.76+/- 0.10 A | centroid=  1.29+/- 0.32 A
+    t= 30- 40 ns: lig_RMSD=  5.76+/- 0.09 A | centroid=  1.31+/- 0.28 A
+    t= 40- 50 ns: lig_RMSD=  5.76+/- 0.08 A | centroid=  1.34+/- 0.29 A
+    t= 50- 60 ns: lig_RMSD=  5.69+/- 0.09 A | centroid=  1.03+/- 0.28 A
+    t= 60- 65 ns: lig_RMSD=  5.79+/- 0.12 A | centroid=  0.80+/- 0.30 A
+    t= 65- 70 ns: lig_RMSD=  5.66+/- 0.08 A | centroid=  0.82+/- 0.26 A
+    t= 70- 80 ns: lig_RMSD=  5.78+/- 0.11 A | centroid=  0.89+/- 0.32 A
+    t= 80- 90 ns: lig_RMSD=  5.67+/- 0.08 A | centroid=  0.85+/- 0.25 A
+    t= 90-100 ns: lig_RMSD=  5.86+/- 0.08 A | centroid=  0.71+/- 0.23 A
+  FULL: lig_RMSD=5.75+/-0.12 A, centroid=1.06+/-0.37 A
+  First5ns: lig_RMSD=5.68 A centroid=0.99 A
+  Last35ns(65-100): lig_RMSD=5.75+/-0.12 A centroid=0.82+/-0.28 A
+  Last10ns(90-100): lig_RMSD=5.86+/-0.08 A centroid=0.71+/-0.23 A
+
+=== 9PFM_DHTI_3 ===
+  CA Kabsch fit RMSD: mean=1.012 sd=0.175 A
+    t=  0-  5 ns: lig_RMSD=  5.99+/- 0.12 A | centroid=  1.54+/- 0.44 A
+    t=  5- 10 ns: lig_RMSD=  6.01+/- 0.16 A | centroid=  1.65+/- 0.50 A
+    t= 10- 20 ns: lig_RMSD=  5.89+/- 0.06 A | centroid=  0.99+/- 0.40 A
+    t= 20- 30 ns: lig_RMSD=  5.90+/- 0.05 A | centroid=  0.79+/- 0.35 A
+    t= 30- 40 ns: lig_RMSD=  5.91+/- 0.05 A | centroid=  0.94+/- 0.28 A
+    t= 40- 50 ns: lig_RMSD=  5.90+/- 0.06 A | centroid=  0.90+/- 0.37 A
+    t= 50- 60 ns: lig_RMSD=  5.87+/- 0.04 A | centroid=  0.53+/- 0.26 A
+    t= 60- 65 ns: lig_RMSD=  5.89+/- 0.05 A | centroid=  0.62+/- 0.32 A
+    t= 65- 70 ns: lig_RMSD=  5.90+/- 0.05 A | centroid=  0.69+/- 0.33 A
+    t= 70- 80 ns: lig_RMSD=  5.91+/- 0.06 A | centroid=  0.74+/- 0.33 A
+    t= 80- 90 ns: lig_RMSD=  5.86+/- 0.10 A | centroid=  1.44+/- 0.34 A
+    t= 90-100 ns: lig_RMSD=  5.91+/- 0.10 A | centroid=  1.67+/- 0.37 A
+  FULL: lig_RMSD=5.90+/-0.09 A, centroid=1.02+/-0.52 A
+  First5ns: lig_RMSD=5.99 A centroid=1.54 A
+  Last35ns(65-100): lig_RMSD=5.89+/-0.09 A centroid=1.20+/-0.54 A
+  Last10ns(90-100): lig_RMSD=5.91+/-0.10 A centroid=1.67+/-0.37 A
+
+=== 8CVN_DHTI ===
+  CA Kabsch fit RMSD: mean=0.946 sd=0.118 A
+    t=  0-  5 ns: lig_RMSD=  8.38+/- 0.90 A | centroid=  7.04+/- 0.67 A
+    t=  5- 10 ns: lig_RMSD=  8.19+/- 1.10 A | centroid=  7.57+/- 1.00 A
+    t= 10- 20 ns: lig_RMSD=  7.86+/- 1.25 A | centroid=  7.47+/- 1.18 A
+    t= 20- 30 ns: lig_RMSD=  6.85+/- 1.55 A | centroid=  6.53+/- 1.58 A
+    t= 30- 40 ns: lig_RMSD=  5.43+/- 0.43 A | centroid=  5.09+/- 0.43 A
+    t= 40- 50 ns: lig_RMSD=  7.54+/- 1.10 A | centroid=  7.21+/- 1.14 A
+    t= 50- 60 ns: lig_RMSD=  6.87+/- 1.18 A | centroid=  6.50+/- 1.22 A
+    t= 60- 65 ns: lig_RMSD=  6.87+/- 2.05 A | centroid=  6.55+/- 2.12 A
+    t= 65- 70 ns: lig_RMSD=  1.40+/- 0.13 A | centroid=  0.85+/- 0.19 A
+    t= 70- 80 ns: lig_RMSD=  1.48+/- 0.20 A | centroid=  1.08+/- 0.26 A
+    t= 80- 90 ns: lig_RMSD=  1.34+/- 0.21 A | centroid=  0.91+/- 0.26 A
+    t= 90-100 ns: lig_RMSD=  1.36+/- 0.23 A | centroid=  0.93+/- 0.29 A
+  FULL: lig_RMSD=5.12+/-2.99 A, centroid=4.67+/-2.98 A
+  First5ns: lig_RMSD=8.38 A centroid=7.04 A
+  Last35ns(65-100): lig_RMSD=1.40+/-0.21 A centroid=0.96+/-0.28 A
+  Last10ns(90-100): lig_RMSD=1.36+/-0.23 A centroid=0.93+/-0.29 A
+
+=== 8CVN_DHTI_2 ===
+  CA Kabsch fit RMSD: mean=1.102 sd=0.137 A
+    t=  0-  5 ns: lig_RMSD=  9.86+/- 0.42 A | centroid=  7.75+/- 0.56 A
+    t=  5- 10 ns: lig_RMSD= 10.38+/- 0.29 A | centroid=  8.42+/- 0.37 A
+    t= 10- 20 ns: lig_RMSD= 10.21+/- 0.33 A | centroid=  8.19+/- 0.42 A
+    t= 20- 30 ns: lig_RMSD= 10.47+/- 0.46 A | centroid=  8.46+/- 0.59 A
+    t= 30- 40 ns: lig_RMSD= 10.70+/- 0.54 A | centroid=  8.83+/- 0.47 A
+    t= 40- 50 ns: lig_RMSD=  8.35+/- 0.66 A | centroid=  8.02+/- 0.68 A
+    t= 50- 60 ns: lig_RMSD=  7.85+/- 0.87 A | centroid=  7.53+/- 0.89 A
+    t= 60- 65 ns: lig_RMSD=  9.15+/- 0.51 A | centroid=  8.74+/- 0.46 A
+    t= 65- 70 ns: lig_RMSD=  8.74+/- 0.56 A | centroid=  8.45+/- 0.59 A
+    t= 70- 80 ns: lig_RMSD=  9.04+/- 0.47 A | centroid=  8.73+/- 0.49 A
+    t= 80- 90 ns: lig_RMSD=  9.04+/- 0.37 A | centroid=  8.76+/- 0.40 A
+    t= 90-100 ns: lig_RMSD=  8.77+/- 0.44 A | centroid=  8.45+/- 0.46 A
+  FULL: lig_RMSD=9.35+/-1.06 A, centroid=8.37+/-0.69 A
+  First5ns: lig_RMSD=9.86 A centroid=7.75 A
+  Last35ns(65-100): lig_RMSD=8.92+/-0.47 A centroid=8.62+/-0.50 A
+  Last10ns(90-100): lig_RMSD=8.77+/-0.44 A centroid=8.46+/-0.46 A
+
+=== 8CVN_DHTI_3 ===
+  CA Kabsch fit RMSD: mean=0.989 sd=0.094 A
+    t=  0-  5 ns: lig_RMSD=  7.78+/- 0.88 A | centroid=  7.42+/- 0.89 A
+    t=  5- 10 ns: lig_RMSD=  8.24+/- 0.45 A | centroid=  7.90+/- 0.46 A
+    t= 10- 20 ns: lig_RMSD=  8.33+/- 0.40 A | centroid=  7.98+/- 0.41 A
+    t= 20- 30 ns: lig_RMSD=  8.65+/- 0.44 A | centroid=  8.28+/- 0.48 A
+    t= 30- 40 ns: lig_RMSD=  8.25+/- 0.50 A | centroid=  7.94+/- 0.54 A
+    t= 40- 50 ns: lig_RMSD=  8.33+/- 0.46 A | centroid=  7.99+/- 0.52 A
+    t= 50- 60 ns: lig_RMSD=  8.56+/- 0.47 A | centroid=  8.28+/- 0.50 A
+    t= 60- 65 ns: lig_RMSD=  8.48+/- 0.40 A | centroid=  8.13+/- 0.43 A
+    t= 65- 70 ns: lig_RMSD=  8.70+/- 0.45 A | centroid=  8.40+/- 0.51 A
+    t= 70- 80 ns: lig_RMSD=  8.48+/- 0.49 A | centroid=  8.18+/- 0.51 A
+    t= 80- 90 ns: lig_RMSD=  8.05+/- 0.42 A | centroid=  7.71+/- 0.46 A
+    t= 90-100 ns: lig_RMSD=  8.62+/- 0.45 A | centroid=  8.33+/- 0.50 A
+  FULL: lig_RMSD=8.39+/-0.54 A, centroid=8.06+/-0.57 A
+  First5ns: lig_RMSD=7.78 A centroid=7.42 A
+  Last35ns(65-100): lig_RMSD=8.43+/-0.52 A centroid=8.12+/-0.56 A
+  Last10ns(90-100): lig_RMSD=8.62+/-0.45 A centroid=8.33+/-0.50 A
+

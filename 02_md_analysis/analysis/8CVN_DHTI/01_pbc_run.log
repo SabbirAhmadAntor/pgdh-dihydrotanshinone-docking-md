@@ -1,0 +1,4 @@
+[8CVN_DHTI] Step 1: pbc mol + center
+[8CVN_DHTI] Step 2: nojump on top of centered trajectory
+[8CVN_DHTI] Ligand COM: raw vs corrected, for jump verification
+[8CVN_DHTI] Phase 1 done

@@ -1,0 +1,87 @@
+# This file was created Fri Jul 31 11:06:23 2026
+# Created by:
+#                 :-) GROMACS - gmx traj, 2026.0-conda_forge (-:
+# 
+# Executable:   /home/antor/miniconda3/envs/gromacs/bin.AVX2_256/gmx
+# Data prefix:  /home/antor/miniconda3/envs/gromacs
+# Working dir:  /home/antor/Downloads/md_15pgdh/9PFL_DHTI/gromacs
+# Command line:
+#   gmx traj -s md.tpr -f /home/antor/md_15pgdh_analysis/9PFL_DHTI/01_pbc/md_nojump.xtc -n /home/antor/md_15pgdh_analysis/9PFL_DHTI/04_contacts/master.ndx -ox /home/antor/md_15pgdh_analysis/9PFL_DHTI/06_crossfit/ref_ligand_frame0.xvg -b 0 -e 0
+# gmx traj is part of G R O M A C S:
+#
+# God Rules Over Mankind, Animals, Cosmos and Such
+#
+@    title "Coordinate"
+@    xaxis  label "Time (ps)"
+@    yaxis  label "Coordinate (nm)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "atom 3985 X"
+@ s1 legend "atom 3985 Y"
+@ s2 legend "atom 3985 Z"
+@ s3 legend "atom 3986 X"
+@ s4 legend "atom 3986 Y"
+@ s5 legend "atom 3986 Z"
+@ s6 legend "atom 3987 X"
+@ s7 legend "atom 3987 Y"
+@ s8 legend "atom 3987 Z"
+@ s9 legend "atom 3988 X"
+@ s10 legend "atom 3988 Y"
+@ s11 legend "atom 3988 Z"
+@ s12 legend "atom 3989 X"
+@ s13 legend "atom 3989 Y"
+@ s14 legend "atom 3989 Z"
+@ s15 legend "atom 3990 X"
+@ s16 legend "atom 3990 Y"
+@ s17 legend "atom 3990 Z"
+@ s18 legend "atom 3991 X"
+@ s19 legend "atom 3991 Y"
+@ s20 legend "atom 3991 Z"
+@ s21 legend "atom 3992 X"
+@ s22 legend "atom 3992 Y"
+@ s23 legend "atom 3992 Z"
+@ s24 legend "atom 3993 X"
+@ s25 legend "atom 3993 Y"
+@ s26 legend "atom 3993 Z"
+@ s27 legend "atom 3994 X"
+@ s28 legend "atom 3994 Y"
+@ s29 legend "atom 3994 Z"
+@ s30 legend "atom 3995 X"
+@ s31 legend "atom 3995 Y"
+@ s32 legend "atom 3995 Z"
+@ s33 legend "atom 3996 X"
+@ s34 legend "atom 3996 Y"
+@ s35 legend "atom 3996 Z"
+@ s36 legend "atom 3997 X"
+@ s37 legend "atom 3997 Y"
+@ s38 legend "atom 3997 Z"
+@ s39 legend "atom 3998 X"
+@ s40 legend "atom 3998 Y"
+@ s41 legend "atom 3998 Z"
+@ s42 legend "atom 3999 X"
+@ s43 legend "atom 3999 Y"
+@ s44 legend "atom 3999 Z"
+@ s45 legend "atom 4000 X"
+@ s46 legend "atom 4000 Y"
+@ s47 legend "atom 4000 Z"
+@ s48 legend "atom 4001 X"
+@ s49 legend "atom 4001 Y"
+@ s50 legend "atom 4001 Z"
+@ s51 legend "atom 4002 X"
+@ s52 legend "atom 4002 Y"
+@ s53 legend "atom 4002 Z"
+@ s54 legend "atom 4003 X"
+@ s55 legend "atom 4003 Y"
+@ s56 legend "atom 4003 Z"
+@ s57 legend "atom 4004 X"
+@ s58 legend "atom 4004 Y"
+@ s59 legend "atom 4004 Z"
+@ s60 legend "atom 4005 X"
+@ s61 legend "atom 4005 Y"
+@ s62 legend "atom 4005 Z"
+ 0	4.552	2.332	2.612	4.422	2.408	2.619	4.404	2.491	2.725	4.285	2.558	2.737	4.179	2.54	2.644	4.193	2.452	2.539	4.098	2.434	2.437	4.118	2.333	2.335	4.227	2.251	2.346	4.332	2.277	2.43	4.315	2.376	2.529	4.013	2.293	2.247	3.887	2.346	2.243	3.849	2.452	2.332	3.734	2.5	2.334	3.956	2.508	2.436	3.939	2.605	2.507	3.8	2.268	2.143	3.755	2.354	2.031	3.897	2.148	2.106	4.018	2.185	2.168

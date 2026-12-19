@@ -1,0 +1,4 @@
+[9PFM_DHTI] Step 1: pbc mol + center
+[9PFM_DHTI] Step 2: nojump on top of centered trajectory
+[9PFM_DHTI] Ligand COM: raw vs corrected, for jump verification
+[9PFM_DHTI] Phase 1 done

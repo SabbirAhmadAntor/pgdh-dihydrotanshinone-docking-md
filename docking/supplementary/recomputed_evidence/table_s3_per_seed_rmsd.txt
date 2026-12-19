@@ -1,0 +1,51 @@
+=== 9PFL (consensus = seed 1) ===
+  seed  1: RMSD to consensus = 0.000 A
+  seed  2: RMSD to consensus = 0.074 A
+  seed  3: RMSD to consensus = 0.031 A
+  seed  4: RMSD to consensus = 0.033 A
+  seed  5: RMSD to consensus = 0.040 A
+  seed  6: RMSD to consensus = 0.042 A
+  seed  7: RMSD to consensus = 0.007 A
+  seed  8: RMSD to consensus = 0.034 A
+  seed  9: RMSD to consensus = 0.041 A
+  seed 10: RMSD to consensus = 0.042 A
+  seed 11: RMSD to consensus = 0.039 A
+  seed 12: RMSD to consensus = 0.041 A
+  seed 13: RMSD to consensus = 0.037 A
+  seed 14: RMSD to consensus = 0.037 A
+  seed 15: RMSD to consensus = 0.048 A
+
+=== 9PFM (consensus = seed 1) ===
+  seed  1: RMSD to consensus = 0.000 A
+  seed  2: RMSD to consensus = 0.062 A
+  seed  3: RMSD to consensus = 0.057 A
+  seed  4: RMSD to consensus = 0.040 A
+  seed  5: RMSD to consensus = 0.045 A
+  seed  6: RMSD to consensus = 0.022 A
+  seed  7: RMSD to consensus = 0.108 A
+  seed  8: RMSD to consensus = 0.047 A
+  seed  9: RMSD to consensus = 0.024 A
+  seed 10: RMSD to consensus = 0.058 A
+  seed 11: RMSD to consensus = 0.017 A
+  seed 12: RMSD to consensus = 0.042 A
+  seed 13: RMSD to consensus = 0.003 A
+  seed 14: RMSD to consensus = 0.041 A
+  seed 15: RMSD to consensus = 0.020 A
+
+=== 8CVN (consensus = seed 1) ===
+  seed  1: RMSD to consensus = 0.000 A
+  seed  2: RMSD to consensus = 0.077 A
+  seed  3: RMSD to consensus = 0.079 A
+  seed  4: RMSD to consensus = 0.092 A
+  seed  5: RMSD to consensus = 0.053 A
+  seed  6: RMSD to consensus = 0.051 A
+  seed  7: RMSD to consensus = 0.053 A
+  seed  8: RMSD to consensus = 0.096 A
+  seed  9: RMSD to consensus = 0.108 A
+  seed 10: RMSD to consensus = 0.105 A
+  seed 11: RMSD to consensus = 0.047 A
+  seed 12: RMSD to consensus = 0.099 A
+  seed 13: RMSD to consensus = 0.061 A
+  seed 14: RMSD to consensus = 0.142 A
+  seed 15: RMSD to consensus = 0.050 A
+

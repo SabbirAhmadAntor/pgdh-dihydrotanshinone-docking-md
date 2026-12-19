@@ -1,0 +1,6 @@
+source leaprc.gaff2
+loadamberparams DTI.frcmod
+DTI = loadmol2 DTI.mol2
+check DTI
+saveoff DTI DTI.lib
+quit
