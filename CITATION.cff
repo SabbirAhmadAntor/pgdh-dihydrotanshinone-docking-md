@@ -1,6 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the preprint as below."
-title: "Docking and Molecular Dynamics of the Natural Diterpenoid Dihydrotanshinone I in Human 15-PGDH Across Three Inhibitor-Bound Receptor Structures"
+type: dataset
+title: "Supporting data: docking and molecular dynamics of dihydrotanshinone I in human 15-PGDH"
+doi: "10.5281/zenodo.21945974"
+url: "https://doi.org/10.5281/zenodo.21945974"
+date-released: 2026-08-15
+license: CC-BY-4.0
 authors:
   - family-names: "Antor"
     given-names: "Sabbir Ahmad"
@@ -25,9 +30,6 @@ authors:
     given-names: "Gokul Chandra"
     affiliation: "Shahjalal University of Science and Technology"
     orcid: "https://orcid.org/0000-0001-9097-6426"
-doi: "10.21203/rs.3.rs-10719902/v1"
-url: "https://doi.org/10.21203/rs.3.rs-10719902/v1"
-license: CC-BY-4.0
 preferred-citation:
   type: article
   status: preprint
